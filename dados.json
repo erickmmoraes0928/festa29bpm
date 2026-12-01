@@ -826,7 +826,7 @@
   },
   {
    "data": "24/11",
-   "desc": "Pix enviado, finalidade a confirmar",
+   "desc": "Adiantamento do chopp",
    "forma": "Pix",
    "valor": 200,
    "doc": "Extrato do banco (comprovante a anexar)"
@@ -846,10 +846,10 @@
   {
    "item": "Chopp",
    "valor": null,
-   "situacao": "Preço a confirmar; o chopp claro é consignado (paga só o consumido)"
+   "situacao": "Adiantamento de R$ 200 já pago (24/11). Preço a confirmar; o chopp claro é consignado (paga só o consumido)"
   }
  ],
- "extrato_data": "30/11/2026, às 22h10",
+ "extrato_data": "30/11/2026, às 22h15",
  "cerveja": {
   "preco_latao": 4.5,
   "preco_litrao": 5.4,
