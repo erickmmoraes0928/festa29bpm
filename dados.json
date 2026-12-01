@@ -1,41 +1,41 @@
 {
- "atualizado_em": "26/11/2026",
+ "atualizado_em": "30/11/2026",
  "indicadores": {
-  "adesoes": 71,
-  "pessoas": 238,
-  "arrecadado_adesoes": 15350,
+  "adesoes": 72,
+  "pessoas": 242,
+  "arrecadado_adesoes": 15650,
   "doacoes": 9668,
-  "total_entradas": 25041.16,
+  "total_entradas": 25341.16,
   "a_receber": 4900,
-  "receita_prevista": 19770,
-  "total_integral": 29438,
-  "custo_buffet": 13745,
+  "receita_prevista": 20070,
+  "total_integral": 29738,
+  "custo_buffet": 14010,
   "despesas": 2219.24,
-  "quitados": 33,
+  "quitados": 34,
   "em_dia": 36,
   "atrasados": 2,
   "brindes": 26,
   "credito_salgados": 1400,
   "custos_a_pagar": 500,
-  "caixa_apos_buffet": 15193,
+  "caixa_apos_buffet": 15228,
   "devolucoes": 480,
-  "saldo_disponivel": 22341.92,
-  "saldo_conta": 22341.95,
+  "saldo_disponivel": 22641.92,
+  "saldo_conta": 22641.95,
   "saldo_especie": 0,
   "rendimentos": 23.16
  },
  "faixas": [
   {
    "faixa": "Adultos (18+)",
-   "pessoas": 171,
+   "pessoas": 174,
    "valor_unitario": 75,
-   "total": 12825
+   "total": 13050
   },
   {
    "faixa": "Adolescentes (12 a 17)",
-   "pessoas": 23,
+   "pessoas": 24,
    "valor_unitario": 40,
-   "total": 920
+   "total": 960
   },
   {
    "faixa": "Crianças (até 11)",
@@ -401,6 +401,13 @@
    "pessoas": 1,
    "situacao": "QUITADO",
    "parcelas": 1
+  },
+  {
+   "posto": "Sgt",
+   "nome": "Luciano da Silva Gouveia",
+   "pessoas": 4,
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "Sgt",
@@ -842,7 +849,7 @@
    "situacao": "Preço a confirmar; o chopp claro é consignado (paga só o consumido)"
   }
  ],
- "extrato_data": "26/11/2026, às 15h45",
+ "extrato_data": "30/11/2026, às 22h10",
  "cerveja": {
   "preco_latao": 4.5,
   "preco_litrao": 5.4,
