@@ -1,23 +1,23 @@
 {
  "atualizado_em": "02/12/2026",
  "indicadores": {
-  "adesoes": 77,
-  "pessoas": 257,
-  "arrecadado_adesoes": 19360,
+  "adesoes": 79,
+  "pessoas": 263,
+  "arrecadado_adesoes": 19870,
   "doacoes": 9668,
-  "total_entradas": 29093.6,
-  "a_receber": 2770,
-  "receita_prevista": 21480,
-  "total_integral": 32074,
-  "custo_buffet": 14760,
-  "despesas": 2219.24,
-  "quitados": 56,
-  "em_dia": 8,
+  "total_entradas": 29603.6,
+  "a_receber": 2710,
+  "receita_prevista": 21930,
+  "total_integral": 32014,
+  "custo_buffet": 15210,
+  "despesas": 2431.66,
+  "quitados": 59,
+  "em_dia": 7,
   "atrasados": 13,
-  "brindes": 27,
+  "brindes": 38,
   "credito_salgados": 1400,
-  "custos_a_pagar": 500,
-  "caixa_apos_buffet": 15888,
+  "custos_a_pagar": 1000,
+  "caixa_apos_buffet": 15388,
   "devolucoes": 480,
   "saldo_disponivel": 27093.66,
   "saldo_conta": 27093.69,
@@ -27,9 +27,9 @@
  "faixas": [
   {
    "faixa": "Adultos (18+)",
-   "pessoas": 184,
+   "pessoas": 190,
    "valor_unitario": 75,
-   "total": 13800
+   "total": 14250
   },
   {
    "faixa": "Adolescentes (12 a 17)",
@@ -271,10 +271,10 @@
   },
   {
    "posto": "ST",
-   "nome": "Renato Machado da Costa",
-   "pessoas": 5,
-   "situacao": "EM DIA",
-   "parcelas": 3
+   "nome": "R. Nascimento (nome completo a informar)",
+   "pessoas": 1,
+   "situacao": "QUITADO",
+   "parcelas": 1
   },
   {
    "posto": "ST",
@@ -363,9 +363,9 @@
   {
    "posto": "Sgt",
    "nome": "Gerlane da Silva Oliveira Filgueira",
-   "pessoas": 4,
-   "situacao": "EM DIA",
-   "parcelas": 2
+   "pessoas": 6,
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "Sgt",
@@ -432,6 +432,13 @@
   },
   {
    "posto": "Sgt",
+   "nome": "Marcio Cesar de Souza",
+   "pessoas": 4,
+   "situacao": "QUITADO",
+   "parcelas": 3
+  },
+  {
+   "posto": "Sgt",
    "nome": "Michelle Pimenta Martins",
    "pessoas": 4,
    "situacao": "PENDENTE",
@@ -463,6 +470,13 @@
    "nome": "Renata Mirian Goulart Dionizio",
    "pessoas": 2,
    "situacao": "QUITADO",
+   "parcelas": 3
+  },
+  {
+   "posto": "Sgt",
+   "nome": "Renato Machado da Costa",
+   "pessoas": 5,
+   "situacao": "EM DIA",
    "parcelas": 3
   },
   {
@@ -545,9 +559,9 @@
   {
    "posto": "Cb",
    "nome": "Karla Pinheiro Mozzer Rocha",
-   "pessoas": 2,
+   "pessoas": 1,
    "situacao": "QUITADO",
-   "parcelas": 3
+   "parcelas": 1
   },
   {
    "posto": "Cb",
@@ -797,6 +811,12 @@
    "empresa": "Tony Lar",
    "itens": "TV 55\"",
    "qtd": 1
+  },
+  {
+   "doador": "Doações diversas",
+   "empresa": "",
+   "itens": "Sanduicheiras elétricas (4), coolers (4), jarra elétrica, conjunto de taças, torradeira",
+   "qtd": 11
   }
  ],
  "bebidas": [
@@ -871,6 +891,13 @@
    "forma": "Pix",
    "valor": 200,
    "doc": "Extrato do banco (comprovante a anexar)"
+  },
+  {
+   "data": "27/11",
+   "desc": "Gastos gerais com a festa, reembolsados por Pix",
+   "forma": "Pix",
+   "valor": 212.42,
+   "doc": "Extrato Itaú (comprovantes a anexar)"
   }
  ],
  "a_pagar": [
@@ -881,8 +908,8 @@
   },
   {
    "item": "Estação de crepe (Sgt Bustilho)",
-   "valor": 500,
-   "situacao": "Custo acertado, a pagar"
+   "valor": 1000,
+   "situacao": "Previsão de R$ 1.000, valor ainda não fechado"
   },
   {
    "item": "Chopp",
