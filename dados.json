@@ -1,23 +1,23 @@
 {
  "atualizado_em": "02/12/2026",
  "indicadores": {
-  "adesoes": 79,
-  "pessoas": 263,
-  "arrecadado_adesoes": 19870,
+  "adesoes": 80,
+  "pessoas": 266,
+  "arrecadado_adesoes": 19970,
   "doacoes": 9668,
-  "total_entradas": 29603.6,
-  "a_receber": 2710,
-  "receita_prevista": 21930,
-  "total_integral": 32014,
-  "custo_buffet": 15210,
+  "total_entradas": 29703.6,
+  "a_receber": 2910,
+  "receita_prevista": 22230,
+  "total_integral": 32214,
+  "custo_buffet": 15400,
   "despesas": 2431.66,
   "quitados": 59,
   "em_dia": 7,
-  "atrasados": 13,
+  "atrasados": 14,
   "brindes": 38,
   "credito_salgados": 1400,
   "custos_a_pagar": 1000,
-  "caixa_apos_buffet": 15388,
+  "caixa_apos_buffet": 15498,
   "devolucoes": 480,
   "saldo_disponivel": 27093.66,
   "saldo_conta": 27093.69,
@@ -27,15 +27,15 @@
  "faixas": [
   {
    "faixa": "Adultos (18+)",
-   "pessoas": 190,
+   "pessoas": 192,
    "valor_unitario": 75,
-   "total": 14250
+   "total": 14400
   },
   {
    "faixa": "Adolescentes (12 a 17)",
-   "pessoas": 24,
+   "pessoas": 25,
    "valor_unitario": 40,
-   "total": 960
+   "total": 1000
   },
   {
    "faixa": "Crianças (até 11)",
@@ -289,6 +289,13 @@
    "pessoas": 3,
    "situacao": "QUITADO",
    "parcelas": 3
+  },
+  {
+   "posto": "Sgt",
+   "nome": "Alex Sandro Braga Alves",
+   "pessoas": 3,
+   "situacao": "PENDENTE",
+   "parcelas": 1
   },
   {
    "posto": "Sgt",
