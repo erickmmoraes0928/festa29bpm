@@ -1,35 +1,35 @@
 {
- "atualizado_em": "30/11/2026",
+ "atualizado_em": "02/12/2026",
  "indicadores": {
-  "adesoes": 72,
-  "pessoas": 242,
-  "arrecadado_adesoes": 15650,
+  "adesoes": 77,
+  "pessoas": 257,
+  "arrecadado_adesoes": 19360,
   "doacoes": 9668,
-  "total_entradas": 25341.16,
-  "a_receber": 4900,
-  "receita_prevista": 20070,
-  "total_integral": 29738,
-  "custo_buffet": 14010,
+  "total_entradas": 29093.6,
+  "a_receber": 2770,
+  "receita_prevista": 21480,
+  "total_integral": 32074,
+  "custo_buffet": 14760,
   "despesas": 2219.24,
-  "quitados": 34,
-  "em_dia": 36,
-  "atrasados": 2,
-  "brindes": 26,
+  "quitados": 56,
+  "em_dia": 8,
+  "atrasados": 13,
+  "brindes": 27,
   "credito_salgados": 1400,
   "custos_a_pagar": 500,
-  "caixa_apos_buffet": 15228,
+  "caixa_apos_buffet": 15888,
   "devolucoes": 480,
-  "saldo_disponivel": 22641.92,
-  "saldo_conta": 22641.95,
+  "saldo_disponivel": 27093.66,
+  "saldo_conta": 27093.69,
   "saldo_especie": 0,
-  "rendimentos": 23.16
+  "rendimentos": 65.6
  },
  "faixas": [
   {
    "faixa": "Adultos (18+)",
-   "pessoas": 174,
+   "pessoas": 184,
    "valor_unitario": 75,
-   "total": 13050
+   "total": 13800
   },
   {
    "faixa": "Adolescentes (12 a 17)",
@@ -39,7 +39,7 @@
   },
   {
    "faixa": "Crianças (até 11)",
-   "pessoas": 44,
+   "pessoas": 49,
    "valor_unitario": 0,
    "total": 0
   }
@@ -49,8 +49,8 @@
    "posto": "Ten-Cel",
    "nome": "Michelle Santos Marcolongo Campos",
    "pessoas": 5,
-   "situacao": "EM DIA",
-   "parcelas": 2
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "Ten-Cel",
@@ -61,23 +61,30 @@
   },
   {
    "posto": "Maj",
+   "nome": "Elias José Braga Furtado",
+   "pessoas": 1,
+   "situacao": "QUITADO",
+   "parcelas": 1
+  },
+  {
+   "posto": "Maj",
    "nome": "Erick Martins de Moraes",
    "pessoas": 4,
-   "situacao": "EM DIA",
+   "situacao": "QUITADO",
    "parcelas": 2
   },
   {
    "posto": "Maj",
    "nome": "Luciano da Silva Souza",
    "pessoas": 5,
-   "situacao": "EM DIA",
-   "parcelas": 1
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "Maj",
    "nome": "Thomaz Costa Menezes",
    "pessoas": 3,
-   "situacao": "EM DIA",
+   "situacao": "PENDENTE",
    "parcelas": 1
   },
   {
@@ -112,14 +119,14 @@
    "posto": "Ten",
    "nome": "Aurelino Medeiros da Silva Filho",
    "pessoas": 4,
-   "situacao": "EM DIA",
-   "parcelas": 2
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "Ten",
    "nome": "Claudinei Dias Barbosa",
    "pessoas": 3,
-   "situacao": "EM DIA",
+   "situacao": "PENDENTE",
    "parcelas": 1
   },
   {
@@ -133,14 +140,14 @@
    "posto": "Ten",
    "nome": "Fagner Bruno da Silva Baptista",
    "pessoas": 4,
-   "situacao": "EM DIA",
+   "situacao": "PENDENTE",
    "parcelas": 1
   },
   {
    "posto": "Ten",
    "nome": "José Roberto da Silva Mello",
    "pessoas": 4,
-   "situacao": "EM DIA",
+   "situacao": "PENDENTE",
    "parcelas": 1
   },
   {
@@ -154,28 +161,28 @@
    "posto": "Ten",
    "nome": "Rodrigo de Lima Branco",
    "pessoas": 3,
-   "situacao": "EM DIA",
-   "parcelas": 1
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "Ten",
    "nome": "Sidclei Bastos da Silva",
    "pessoas": 4,
-   "situacao": "EM DIA",
-   "parcelas": 1
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "ST",
    "nome": "Carlos Eduardo Tavares Montovani",
    "pessoas": 4,
-   "situacao": "EM DIA",
-   "parcelas": 1
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "ST",
    "nome": "Cristiano Resende da Silva",
    "pessoas": 5,
-   "situacao": "EM DIA",
+   "situacao": "PENDENTE",
    "parcelas": 1
   },
   {
@@ -196,8 +203,8 @@
    "posto": "ST",
    "nome": "Elindomar Fernandes de Almeida",
    "pessoas": 1,
-   "situacao": "EM DIA",
-   "parcelas": 1
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "ST",
@@ -210,8 +217,8 @@
    "posto": "ST",
    "nome": "Gideon Alex de Oliveira Melo",
    "pessoas": 4,
-   "situacao": "EM DIA",
-   "parcelas": 1
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "ST",
@@ -231,6 +238,13 @@
    "posto": "ST",
    "nome": "Luciano Nascimento Roli",
    "pessoas": 5,
+   "situacao": "QUITADO",
+   "parcelas": 3
+  },
+  {
+   "posto": "ST",
+   "nome": "Manoel Nacife Baptista Junior",
+   "pessoas": 2,
    "situacao": "QUITADO",
    "parcelas": 3
   },
@@ -258,16 +272,16 @@
   {
    "posto": "ST",
    "nome": "Renato Machado da Costa",
-   "pessoas": 3,
+   "pessoas": 5,
    "situacao": "EM DIA",
-   "parcelas": 2
+   "parcelas": 3
   },
   {
    "posto": "ST",
    "nome": "Rodrigo da Silva Oliveira",
    "pessoas": 4,
    "situacao": "EM DIA",
-   "parcelas": 1
+   "parcelas": 2
   },
   {
    "posto": "Sgt",
@@ -301,7 +315,7 @@
    "posto": "Sgt",
    "nome": "Anésio Rosa de Freitas Junior",
    "pessoas": 4,
-   "situacao": "EM DIA",
+   "situacao": "PENDENTE",
    "parcelas": 1
   },
   {
@@ -322,8 +336,8 @@
    "posto": "Sgt",
    "nome": "Deiveson de Araujo Ribeiro",
    "pessoas": 4,
-   "situacao": "EM DIA",
-   "parcelas": 1
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "Sgt",
@@ -343,8 +357,8 @@
    "posto": "Sgt",
    "nome": "Geovane Moreira Salles",
    "pessoas": 4,
-   "situacao": "PENDENTE",
-   "parcelas": 0
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "Sgt",
@@ -364,8 +378,8 @@
    "posto": "Sgt",
    "nome": "Higor Gabriel Aleixo Dutra",
    "pessoas": 3,
-   "situacao": "EM DIA",
-   "parcelas": 1
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "Sgt",
@@ -378,8 +392,8 @@
    "posto": "Sgt",
    "nome": "Isaias Olla Corrêa",
    "pessoas": 3,
-   "situacao": "EM DIA",
-   "parcelas": 2
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "Sgt",
@@ -413,19 +427,26 @@
    "posto": "Sgt",
    "nome": "Marcelo Pereira",
    "pessoas": 3,
-   "situacao": "EM DIA",
-   "parcelas": 1
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "Sgt",
    "nome": "Michelle Pimenta Martins",
    "pessoas": 4,
-   "situacao": "EM DIA",
+   "situacao": "PENDENTE",
    "parcelas": 1
   },
   {
    "posto": "Sgt",
    "nome": "Milton Romão Freitas",
+   "pessoas": 4,
+   "situacao": "QUITADO",
+   "parcelas": 3
+  },
+  {
+   "posto": "Sgt",
+   "nome": "Natalia Aguilar da Silva",
    "pessoas": 4,
    "situacao": "QUITADO",
    "parcelas": 3
@@ -441,8 +462,8 @@
    "posto": "Sgt",
    "nome": "Renata Mirian Goulart Dionizio",
    "pessoas": 2,
-   "situacao": "EM DIA",
-   "parcelas": 2
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "Sgt",
@@ -455,14 +476,14 @@
    "posto": "Sgt",
    "nome": "Ricardo Augusto Guedes Padilha",
    "pessoas": 3,
-   "situacao": "EM DIA",
+   "situacao": "PENDENTE",
    "parcelas": 1
   },
   {
    "posto": "Sgt",
    "nome": "Roberta Aparecida Picanço Primay",
    "pessoas": 4,
-   "situacao": "EM DIA",
+   "situacao": "PENDENTE",
    "parcelas": 1
   },
   {
@@ -476,21 +497,21 @@
    "posto": "Sgt",
    "nome": "Sidilan Cardoso Ferreira",
    "pessoas": 4,
-   "situacao": "EM DIA",
-   "parcelas": 1
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "Sgt",
    "nome": "Silvana Rodrigues Campos",
    "pessoas": 4,
-   "situacao": "EM DIA",
-   "parcelas": 2
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "Sgt",
    "nome": "Valeriana Correa da Silva",
    "pessoas": 4,
-   "situacao": "EM DIA",
+   "situacao": "PENDENTE",
    "parcelas": 1
   },
   {
@@ -504,7 +525,7 @@
    "posto": "Sgt",
    "nome": "Vanessa de Freitas da Costa Lemos",
    "pessoas": 4,
-   "situacao": "EM DIA",
+   "situacao": "PENDENTE",
    "parcelas": 1
   },
   {
@@ -523,15 +544,29 @@
   },
   {
    "posto": "Cb",
+   "nome": "Karla Pinheiro Mozzer Rocha",
+   "pessoas": 2,
+   "situacao": "QUITADO",
+   "parcelas": 3
+  },
+  {
+   "posto": "Cb",
    "nome": "Phabiandres Vieira Pacheco Pontes",
    "pessoas": 3,
-   "situacao": "EM DIA",
+   "situacao": "PENDENTE",
    "parcelas": 1
   },
   {
    "posto": "Cb",
    "nome": "Roberto Carlos Souza Amorim",
    "pessoas": 3,
+   "situacao": "QUITADO",
+   "parcelas": 3
+  },
+  {
+   "posto": "Sd",
+   "nome": "Fabiano Miranda Garcia Filho",
+   "pessoas": 4,
    "situacao": "QUITADO",
    "parcelas": 3
   },
@@ -756,6 +791,12 @@
    "empresa": "Mercado",
    "itens": "Cafeteira",
    "qtd": 1
+  },
+  {
+   "doador": "Toninho (Tony Lar)",
+   "empresa": "Tony Lar",
+   "itens": "TV 55\"",
+   "qtd": 1
   }
  ],
  "bebidas": [
@@ -849,7 +890,7 @@
    "situacao": "Adiantamento de R$ 200 já pago (24/11). Preço a confirmar; o chopp claro é consignado (paga só o consumido)"
   }
  ],
- "extrato_data": "30/11/2026, às 22h15",
+ "extrato_data": "02/12/2026",
  "cerveja": {
   "preco_latao": 4.5,
   "preco_litrao": 5.4,
