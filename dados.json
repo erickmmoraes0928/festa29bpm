@@ -10,17 +10,17 @@
   "receita_prevista": 22530,
   "total_integral": 32214,
   "custo_buffet": 15700,
-  "despesas": 2431.66,
+  "despesas": 4231.66,
   "quitados": 60,
   "em_dia": 7,
   "atrasados": 14,
   "brindes": 38,
   "credito_salgados": 1400,
-  "custos_a_pagar": 1000,
-  "caixa_apos_buffet": 15498,
+  "custos_a_pagar": 0,
+  "caixa_apos_buffet": 16498,
   "devolucoes": 480,
-  "saldo_disponivel": 27093.66,
-  "saldo_conta": 27093.69,
+  "saldo_disponivel": 25293.66,
+  "saldo_conta": 25293.69,
   "saldo_especie": 0,
   "rendimentos": 65.6
  },
@@ -912,6 +912,27 @@
    "forma": "Pix",
    "valor": 212.42,
    "doc": "Extrato Itaú (comprovantes a anexar)"
+  },
+  {
+   "data": "03/12",
+   "desc": "DJ da festa",
+   "forma": "Pix",
+   "valor": 500,
+   "doc": "Comprovante a anexar"
+  },
+  {
+   "data": "03/12",
+   "desc": "Estação de crepe",
+   "forma": "Pix",
+   "valor": 1000,
+   "doc": "Comprovante a anexar"
+  },
+  {
+   "data": "03/12",
+   "desc": "Monitores dos brinquedos",
+   "forma": "Pix",
+   "valor": 300,
+   "doc": "Comprovante a anexar"
   }
  ],
  "a_pagar": [
@@ -919,11 +940,6 @@
    "item": "Buffet (Victor Festas e Eventos)",
    "ref": "custo_buffet",
    "situacao": "Estimado, acerto final após a confirmação de presenças"
-  },
-  {
-   "item": "Estação de crepe (Sgt Bustilho)",
-   "valor": 1000,
-   "situacao": "Previsão de R$ 1.000, valor ainda não fechado"
   },
   {
    "item": "Chopp",
