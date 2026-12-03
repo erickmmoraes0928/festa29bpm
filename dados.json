@@ -1,25 +1,25 @@
 {
  "atualizado_em": "03/12/2026",
  "indicadores": {
-  "adesoes": 83,
-  "pessoas": 281,
-  "arrecadado_adesoes": 21670,
-  "doacoes": 9668,
-  "total_entradas": 31404.38,
+  "adesoes": 85,
+  "pessoas": 284,
+  "arrecadado_adesoes": 22120,
+  "doacoes": 10168,
+  "total_entradas": 32354.38,
   "a_receber": 2500,
-  "receita_prevista": 23220,
+  "receita_prevista": 23670,
   "total_integral": 34304,
-  "custo_buffet": 16150,
-  "despesas": 4231.66,
-  "quitados": 65,
+  "custo_buffet": 16300,
+  "despesas": 3321.66,
+  "quitados": 67,
   "em_dia": 6,
   "atrasados": 12,
   "brindes": 38,
   "credito_salgados": 1400,
-  "custos_a_pagar": 0,
-  "caixa_apos_buffet": 16738,
+  "custos_a_pagar": 1800,
+  "caixa_apos_buffet": 15738,
   "devolucoes": 780,
-  "saldo_disponivel": 26904.44,
+  "saldo_disponivel": 28704.44,
   "saldo_conta": 28704.47,
   "saldo_especie": 0,
   "rendimentos": 66.38
@@ -27,9 +27,9 @@
  "faixas": [
   {
    "faixa": "Adultos (18+)",
-   "pessoas": 202,
+   "pessoas": 204,
    "valor_unitario": 75,
-   "total": 15150
+   "total": 15300
   },
   {
    "faixa": "Adolescentes (12 a 17)",
@@ -39,7 +39,7 @@
   },
   {
    "faixa": "Crianças (até 11)",
-   "pessoas": 54,
+   "pessoas": 55,
    "valor_unitario": 0,
    "total": 0
   }
@@ -355,6 +355,13 @@
   },
   {
    "posto": "Sgt",
+   "nome": "Deivid Iack Cozendey",
+   "pessoas": 1,
+   "situacao": "QUITADO",
+   "parcelas": 1
+  },
+  {
+   "posto": "Sgt",
    "nome": "Elisandra Lacerda da Penha",
    "pessoas": 8,
    "situacao": "QUITADO",
@@ -618,6 +625,13 @@
    "pessoas": 2,
    "situacao": "QUITADO",
    "parcelas": 2
+  },
+  {
+   "posto": "Sd",
+   "nome": "Osorio Junio Candido da Silva",
+   "pessoas": 2,
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "Sd",
@@ -929,31 +943,17 @@
   },
   {
    "data": "03/12",
-   "desc": "DJ da festa",
-   "forma": "Pix",
-   "valor": 500,
-   "doc": "Comprovante a anexar"
-  },
-  {
-   "data": "03/12",
-   "desc": "Estação de crepe",
-   "forma": "Pix",
-   "valor": 1000,
-   "doc": "Comprovante a anexar"
-  },
-  {
-   "data": "03/12",
-   "desc": "Monitores dos brinquedos",
-   "forma": "Pix",
-   "valor": 300,
-   "doc": "Comprovante a anexar"
-  },
-  {
-   "data": "03/12",
    "desc": "Devolução integral por desistência de adesão",
    "forma": "Pix",
    "valor": 300,
    "doc": "Comprovante arquivado"
+  },
+  {
+   "data": "03/12",
+   "desc": "Bebidas (Shopp do Vinho)",
+   "forma": "Pix",
+   "valor": 890,
+   "doc": "Extrato Itaú (nota a anexar)"
   }
  ],
  "a_pagar": [
@@ -965,7 +965,22 @@
   {
    "item": "Chopp",
    "valor": null,
-   "situacao": "Adiantamento de R$ 200 já pago (24/11). Preço a confirmar; o chopp claro é consignado (paga só o consumido)"
+   "situacao": "Adiantamento de R$ 200 já pago (24/11). 4 barris de chopp claro de bonificação; 6 barris consignados, pagos só se forem usados"
+  },
+  {
+   "item": "DJ da festa",
+   "valor": 500,
+   "situacao": "A pagar em 03/12"
+  },
+  {
+   "item": "Estação de crepe",
+   "valor": 1000,
+   "situacao": "A pagar em 03/12"
+  },
+  {
+   "item": "Monitores dos brinquedos",
+   "valor": 300,
+   "situacao": "A pagar em 03/12"
   }
  ],
  "extrato_data": "03/12/2026",
