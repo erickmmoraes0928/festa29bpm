@@ -1,17 +1,17 @@
 {
- "atualizado_em": "02/12/2026",
+ "atualizado_em": "03/12/2026",
  "indicadores": {
-  "adesoes": 80,
-  "pessoas": 266,
-  "arrecadado_adesoes": 19970,
+  "adesoes": 81,
+  "pessoas": 270,
+  "arrecadado_adesoes": 20270,
   "doacoes": 9668,
-  "total_entradas": 29703.6,
+  "total_entradas": 30003.6,
   "a_receber": 2910,
-  "receita_prevista": 22230,
+  "receita_prevista": 22530,
   "total_integral": 32214,
-  "custo_buffet": 15400,
+  "custo_buffet": 15700,
   "despesas": 2431.66,
-  "quitados": 59,
+  "quitados": 60,
   "em_dia": 7,
   "atrasados": 14,
   "brindes": 38,
@@ -27,9 +27,9 @@
  "faixas": [
   {
    "faixa": "Adultos (18+)",
-   "pessoas": 192,
+   "pessoas": 196,
    "valor_unitario": 75,
-   "total": 14400
+   "total": 14700
   },
   {
    "faixa": "Adolescentes (12 a 17)",
@@ -275,6 +275,13 @@
    "pessoas": 1,
    "situacao": "QUITADO",
    "parcelas": 1
+  },
+  {
+   "posto": "ST",
+   "nome": "Reginaldo Roza Mozer",
+   "pessoas": 4,
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "ST",
@@ -924,7 +931,7 @@
    "situacao": "Adiantamento de R$ 200 já pago (24/11). Preço a confirmar; o chopp claro é consignado (paga só o consumido)"
   }
  ],
- "extrato_data": "02/12/2026",
+ "extrato_data": "03/12/2026",
  "cerveja": {
   "preco_latao": 4.5,
   "preco_litrao": 5.4,
