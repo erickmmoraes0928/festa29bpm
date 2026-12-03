@@ -1,35 +1,35 @@
 {
  "atualizado_em": "03/12/2026",
  "indicadores": {
-  "adesoes": 81,
-  "pessoas": 270,
-  "arrecadado_adesoes": 20530,
+  "adesoes": 83,
+  "pessoas": 281,
+  "arrecadado_adesoes": 21670,
   "doacoes": 9668,
-  "total_entradas": 30263.6,
-  "a_receber": 2650,
-  "receita_prevista": 22530,
-  "total_integral": 32214,
-  "custo_buffet": 15700,
+  "total_entradas": 31404.38,
+  "a_receber": 2500,
+  "receita_prevista": 23220,
+  "total_integral": 34304,
+  "custo_buffet": 16150,
   "despesas": 4231.66,
-  "quitados": 62,
+  "quitados": 65,
   "em_dia": 6,
-  "atrasados": 13,
+  "atrasados": 12,
   "brindes": 38,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
-  "caixa_apos_buffet": 16498,
-  "devolucoes": 480,
-  "saldo_disponivel": 25553.66,
-  "saldo_conta": 25553.69,
+  "caixa_apos_buffet": 16738,
+  "devolucoes": 780,
+  "saldo_disponivel": 26904.44,
+  "saldo_conta": 28704.47,
   "saldo_especie": 0,
-  "rendimentos": 65.6
+  "rendimentos": 66.38
  },
  "faixas": [
   {
    "faixa": "Adultos (18+)",
-   "pessoas": 196,
+   "pessoas": 202,
    "valor_unitario": 75,
-   "total": 14700
+   "total": 15150
   },
   {
    "faixa": "Adolescentes (12 a 17)",
@@ -39,7 +39,7 @@
   },
   {
    "faixa": "Crianças (até 11)",
-   "pessoas": 49,
+   "pessoas": 54,
    "valor_unitario": 0,
    "total": 0
   }
@@ -369,6 +369,13 @@
   },
   {
    "posto": "Sgt",
+   "nome": "Gelso Cristovam de Souza",
+   "pessoas": 7,
+   "situacao": "QUITADO",
+   "parcelas": 3
+  },
+  {
+   "posto": "Sgt",
    "nome": "Geovane Moreira Salles",
    "pessoas": 4,
    "situacao": "QUITADO",
@@ -391,13 +398,6 @@
   {
    "posto": "Sgt",
    "nome": "Higor Gabriel Aleixo Dutra",
-   "pessoas": 3,
-   "situacao": "QUITADO",
-   "parcelas": 3
-  },
-  {
-   "posto": "Sgt",
-   "nome": "Isac",
    "pessoas": 3,
    "situacao": "QUITADO",
    "parcelas": 3
@@ -427,6 +427,13 @@
    "posto": "Sgt",
    "nome": "Karen Franciele Franco Cruz",
    "pessoas": 1,
+   "situacao": "QUITADO",
+   "parcelas": 1
+  },
+  {
+   "posto": "Sgt",
+   "nome": "Lucas Ribeiro Esposti",
+   "pessoas": 2,
    "situacao": "QUITADO",
    "parcelas": 1
   },
@@ -516,6 +523,13 @@
   },
   {
    "posto": "Sgt",
+   "nome": "Sergio Carbutt Fumian",
+   "pessoas": 5,
+   "situacao": "QUITADO",
+   "parcelas": 3
+  },
+  {
+   "posto": "Sgt",
    "nome": "Sheila Cristiane Andrade de Lima",
    "pessoas": 3,
    "situacao": "QUITADO",
@@ -581,8 +595,8 @@
    "posto": "Cb",
    "nome": "Phabiandres Vieira Pacheco Pontes",
    "pessoas": 3,
-   "situacao": "PENDENTE",
-   "parcelas": 1
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "Cb",
@@ -933,6 +947,13 @@
    "forma": "Pix",
    "valor": 300,
    "doc": "Comprovante a anexar"
+  },
+  {
+   "data": "03/12",
+   "desc": "Devolução integral por desistência de adesão",
+   "forma": "Pix",
+   "valor": 300,
+   "doc": "Comprovante arquivado"
   }
  ],
  "a_pagar": [
