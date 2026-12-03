@@ -3,24 +3,24 @@
  "indicadores": {
   "adesoes": 81,
   "pessoas": 270,
-  "arrecadado_adesoes": 20270,
+  "arrecadado_adesoes": 20530,
   "doacoes": 9668,
-  "total_entradas": 30003.6,
-  "a_receber": 2910,
+  "total_entradas": 30263.6,
+  "a_receber": 2650,
   "receita_prevista": 22530,
   "total_integral": 32214,
   "custo_buffet": 15700,
   "despesas": 4231.66,
-  "quitados": 60,
-  "em_dia": 7,
-  "atrasados": 14,
+  "quitados": 62,
+  "em_dia": 6,
+  "atrasados": 13,
   "brindes": 38,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
   "caixa_apos_buffet": 16498,
   "devolucoes": 480,
-  "saldo_disponivel": 25293.66,
-  "saldo_conta": 25293.69,
+  "saldo_disponivel": 25553.66,
+  "saldo_conta": 25553.69,
   "saldo_especie": 0,
   "rendimentos": 65.6
  },
@@ -126,8 +126,8 @@
    "posto": "Ten",
    "nome": "Claudinei Dias Barbosa",
    "pessoas": 3,
-   "situacao": "PENDENTE",
-   "parcelas": 1
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "Ten",
@@ -357,8 +357,8 @@
    "posto": "Sgt",
    "nome": "Elisandra Lacerda da Penha",
    "pessoas": 8,
-   "situacao": "EM DIA",
-   "parcelas": 2
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "Sgt",
