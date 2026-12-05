@@ -1,45 +1,45 @@
 {
- "atualizado_em": "03/12/2026",
+ "atualizado_em": "05/12/2026",
  "indicadores": {
-  "adesoes": 85,
-  "pessoas": 284,
-  "arrecadado_adesoes": 22120,
+  "adesoes": 90,
+  "pessoas": 301,
+  "arrecadado_adesoes": 23470,
   "doacoes": 10168,
-  "total_entradas": 32354.38,
+  "total_entradas": 33731.2,
   "a_receber": 2500,
-  "receita_prevista": 23670,
-  "total_integral": 34304,
-  "custo_buffet": 16300,
-  "despesas": 3321.66,
-  "quitados": 67,
+  "receita_prevista": 25020,
+  "total_integral": 35654,
+  "custo_buffet": 17205,
+  "despesas": 4621.66,
+  "quitados": 72,
   "em_dia": 6,
   "atrasados": 12,
   "brindes": 38,
   "credito_salgados": 1400,
-  "custos_a_pagar": 1800,
-  "caixa_apos_buffet": 15738,
+  "custos_a_pagar": 500,
+  "caixa_apos_buffet": 17483,
   "devolucoes": 780,
-  "saldo_disponivel": 28704.44,
-  "saldo_conta": 28704.47,
+  "saldo_disponivel": 28781.26,
+  "saldo_conta": 28781.29,
   "saldo_especie": 0,
-  "rendimentos": 66.38
+  "rendimentos": 93.2
  },
  "faixas": [
   {
    "faixa": "Adultos (18+)",
-   "pessoas": 204,
+   "pessoas": 215,
    "valor_unitario": 75,
-   "total": 15300
+   "total": 16125
   },
   {
    "faixa": "Adolescentes (12 a 17)",
-   "pessoas": 25,
+   "pessoas": 27,
    "valor_unitario": 40,
-   "total": 1000
+   "total": 1080
   },
   {
    "faixa": "Crianças (até 11)",
-   "pessoas": 55,
+   "pessoas": 59,
    "valor_unitario": 0,
    "total": 0
   }
@@ -71,7 +71,7 @@
    "nome": "Erick Martins de Moraes",
    "pessoas": 4,
    "situacao": "QUITADO",
-   "parcelas": 2
+   "parcelas": 3
   },
   {
    "posto": "Maj",
@@ -173,6 +173,13 @@
   },
   {
    "posto": "ST",
+   "nome": "Alexandre Soares Teixeira",
+   "pessoas": 4,
+   "situacao": "QUITADO",
+   "parcelas": 3
+  },
+  {
+   "posto": "ST",
    "nome": "Carlos Eduardo Tavares Montovani",
    "pessoas": 4,
    "situacao": "QUITADO",
@@ -231,6 +238,13 @@
    "posto": "ST",
    "nome": "Jean Carlos Pereira da Costa",
    "pessoas": 5,
+   "situacao": "QUITADO",
+   "parcelas": 3
+  },
+  {
+   "posto": "ST",
+   "nome": "Julio Cesar Bouzada Soares",
+   "pessoas": 3,
    "situacao": "QUITADO",
    "parcelas": 3
   },
@@ -371,6 +385,13 @@
    "posto": "Sgt",
    "nome": "Evaldo Sant Ana Braga",
    "pessoas": 3,
+   "situacao": "QUITADO",
+   "parcelas": 3
+  },
+  {
+   "posto": "Sgt",
+   "nome": "F. Santos",
+   "pessoas": 4,
    "situacao": "QUITADO",
    "parcelas": 3
   },
@@ -586,6 +607,13 @@
   },
   {
    "posto": "Sgt",
+   "nome": "Willy da Silva Pinto",
+   "pessoas": 5,
+   "situacao": "QUITADO",
+   "parcelas": 3
+  },
+  {
+   "posto": "Sgt",
    "nome": "Wilson José Cascardo Filho",
    "pessoas": 1,
    "situacao": "QUITADO",
@@ -639,6 +667,13 @@
    "pessoas": 3,
    "situacao": "QUITADO",
    "parcelas": 3
+  },
+  {
+   "posto": "",
+   "nome": "Rogério José Eufrazio Barbosa",
+   "pessoas": 1,
+   "situacao": "QUITADO",
+   "parcelas": 1
   }
  ],
  "doacoes": [
@@ -954,6 +989,20 @@
    "forma": "Pix",
    "valor": 890,
    "doc": "Extrato Itaú (nota a anexar)"
+  },
+  {
+   "data": "03/12",
+   "desc": "Estação de crepe",
+   "forma": "Pix",
+   "valor": 1000,
+   "doc": "Extrato Itaú (comprovante a anexar)"
+  },
+  {
+   "data": "03/12",
+   "desc": "Monitores dos brinquedos",
+   "forma": "Pix",
+   "valor": 300,
+   "doc": "Extrato Itaú (comprovante a anexar)"
   }
  ],
  "a_pagar": [
@@ -965,25 +1014,15 @@
   {
    "item": "Chopp",
    "valor": null,
-   "situacao": "Adiantamento de R$ 200 já pago (24/11). 4 barris de chopp claro de bonificação; 6 barris consignados, pagos só se forem usados"
+   "situacao": "Adiantamento de R$ 200 já pago (24/11). 4 barris de chopp claro de bonificação; barris consignados (R$ 420) pagos só se forem usados"
   },
   {
    "item": "DJ da festa",
    "valor": 500,
-   "situacao": "A pagar em 03/12"
-  },
-  {
-   "item": "Estação de crepe",
-   "valor": 1000,
-   "situacao": "A pagar em 03/12"
-  },
-  {
-   "item": "Monitores dos brinquedos",
-   "valor": 300,
-   "situacao": "A pagar em 03/12"
+   "situacao": "A pagar (ainda não consta no extrato)"
   }
  ],
- "extrato_data": "03/12/2026",
+ "extrato_data": "05/12/2026",
  "cerveja": {
   "preco_latao": 4.5,
   "preco_litrao": 5.4,
