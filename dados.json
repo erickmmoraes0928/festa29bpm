@@ -307,6 +307,13 @@
    "parcelas": 2
   },
   {
+   "posto": "ST",
+   "nome": "Rogério José Eufrazio Barbosa",
+   "pessoas": 1,
+   "situacao": "QUITADO",
+   "parcelas": 1
+  },
+  {
    "posto": "Sgt",
    "nome": "Adriana Werlick Alves",
    "pessoas": 3,
@@ -669,13 +676,6 @@
    "pessoas": 3,
    "situacao": "QUITADO",
    "parcelas": 3
-  },
-  {
-   "posto": "",
-   "nome": "Rogério José Eufrazio Barbosa",
-   "pessoas": 1,
-   "situacao": "QUITADO",
-   "parcelas": 1
   }
  ],
  "doacoes": [
