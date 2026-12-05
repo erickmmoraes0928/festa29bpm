@@ -107,7 +107,7 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);padding-left:max(
         <h1 class="fx-title">Painel de controle da festa</h1>
       </div>
     </div>
-    <p class="fx-take">Já arrecadamos <b data-draw="ind" data-fmt="brl" data-source="indicadores" data-field="valor" data-where="indicador=total_entradas">—</b>, com <b data-draw="ind" data-fmt="int" data-source="indicadores" data-field="valor" data-where="indicador=adesoes">—</b> adesões e <b data-draw="ind" data-fmt="int" data-source="indicadores" data-field="valor" data-where="indicador=pessoas">—</b> pessoas previstas. O buffet está estimado em <b data-draw="ind" data-fmt="brl" data-source="indicadores" data-field="valor" data-where="indicador=custo_buffet">—</b>. Adesões em atraso: <b data-draw="ind" data-fmt="int" data-source="indicadores" data-field="valor" data-where="indicador=atrasados">—</b>.</p>
+    <p class="fx-take">Já arrecadamos <b data-draw="ind" data-fmt="brl" data-source="indicadores" data-field="valor" data-where="indicador=total_arrecadado">—</b>, com <b data-draw="ind" data-fmt="int" data-source="indicadores" data-field="valor" data-where="indicador=adesoes">—</b> adesões e <b data-draw="ind" data-fmt="int" data-source="indicadores" data-field="valor" data-where="indicador=pessoas">—</b> pessoas previstas. O buffet está estimado em <b data-draw="ind" data-fmt="brl" data-source="indicadores" data-field="valor" data-where="indicador=custo_buffet">—</b>. Adesões em atraso: <b data-draw="ind" data-fmt="int" data-source="indicadores" data-field="valor" data-where="indicador=atrasados">—</b>.</p>
     <div class="fx-facts">
       <span class="fx-fact"><strong>Data</strong>23/12/2026, quarta-feira</span>
       <span class="fx-fact"><strong>Início</strong>15h</span>
@@ -138,8 +138,8 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);padding-left:max(
     </div>
     <div class="fx-tile">
       <div class="k">Total arrecadado</div>
-      <div class="v" data-draw="ind" data-fmt="brl" data-source="indicadores" data-field="valor" data-where="indicador=total_entradas">—</div>
-      <div class="s"><b data-draw="ind" data-fmt="brl" data-source="indicadores" data-field="valor" data-where="indicador=arrecadado_adesoes">—</b> de adesões e <b data-draw="ind" data-fmt="brl" data-source="indicadores" data-field="valor" data-where="indicador=doacoes">—</b> de doações</div>
+      <div class="v" data-draw="ind" data-fmt="brl" data-source="indicadores" data-field="valor" data-where="indicador=total_arrecadado">—</div>
+      <div class="s"><b data-draw="ind" data-fmt="brl" data-source="indicadores" data-field="valor" data-where="indicador=arrecadado_adesoes_liq">—</b> de adesões e <b data-draw="ind" data-fmt="brl" data-source="indicadores" data-field="valor" data-where="indicador=doacoes">—</b> de doações</div>
     </div>
     <div class="fx-tile">
       <div class="k">Saídas pagas</div>
@@ -351,7 +351,7 @@ fetch('dados.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(D=>{
  document.getElementById('fx-data').textContent=D.atualizado_em;
  document.querySelectorAll('[data-draw="ind"]').forEach(el=>{const k=new URLSearchParams(el.dataset.where).get('indicador');el.textContent=(k in I)?fmt(Number(I[k]),el.dataset.fmt):'—';});
  document.querySelectorAll('[data-draw="fin"]').forEach(el=>bars(el,[
-  ['receita_prevista','Adesões com pagamento integral',C[4]],['arrecadado_adesoes','Arrecadado com adesões',C[0]],
+  ['receita_prevista','Adesões com pagamento integral',C[4]],['arrecadado_adesoes_liq','Arrecadado com adesões',C[0]],
   ['doacoes','Doações recebidas',C[1]],['a_receber','Parcelas a receber',C[2]],['custo_buffet','Buffet estimado',C[3]]
  ].map(([k,lab,color])=>({lab,color,v:Number(I[k]||0),txt:brl.format(Number(I[k]||0))}))));
  document.querySelectorAll('[data-draw="faixas-bar"]').forEach(el=>bars(el,D.faixas.map((r,i)=>({lab:r.faixa,color:C[i],v:Number(r.pessoas),txt:int.format(r.pessoas)+' pessoas'}))));

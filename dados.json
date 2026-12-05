@@ -22,7 +22,9 @@
   "saldo_disponivel": 28781.26,
   "saldo_conta": 28781.29,
   "saldo_especie": 0,
-  "rendimentos": 93.2
+  "rendimentos": 93.2,
+  "total_arrecadado": 32951.2,
+  "arrecadado_adesoes_liq": 22690
  },
  "faixas": [
   {
