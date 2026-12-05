@@ -10,17 +10,17 @@
   "receita_prevista": 25020,
   "total_integral": 35654,
   "custo_buffet": 17205,
-  "despesas": 4621.66,
+  "despesas": 5121.66,
   "quitados": 72,
   "em_dia": 6,
   "atrasados": 12,
   "brindes": 38,
   "credito_salgados": 1400,
-  "custos_a_pagar": 500,
-  "caixa_apos_buffet": 17633,
+  "custos_a_pagar": 0,
+  "caixa_apos_buffet": 18133,
   "devolucoes": 780,
-  "saldo_disponivel": 28781.26,
-  "saldo_conta": 28781.29,
+  "saldo_disponivel": 28281.26,
+  "saldo_conta": 28281.29,
   "saldo_especie": 0,
   "rendimentos": 93.2,
   "total_arrecadado": 33101.2,
@@ -1005,6 +1005,13 @@
    "forma": "Pix",
    "valor": 300,
    "doc": "Extrato Itaú (comprovante a anexar)"
+  },
+  {
+   "data": "05/12",
+   "desc": "DJ da festa",
+   "forma": "Pix",
+   "valor": 500,
+   "doc": "Comprovante a anexar"
   }
  ],
  "a_pagar": [
@@ -1017,11 +1024,6 @@
    "item": "Chopp",
    "valor": null,
    "situacao": "Adiantamento de R$ 200 já pago (24/11). 4 barris de chopp claro de bonificação; barris consignados (R$ 420) pagos só se forem usados"
-  },
-  {
-   "item": "DJ da festa",
-   "valor": 500,
-   "situacao": "A pagar (ainda não consta no extrato)"
   }
  ],
  "extrato_data": "05/12/2026",
