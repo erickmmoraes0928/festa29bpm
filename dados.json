@@ -2,22 +2,22 @@
  "atualizado_em": "05/12/2026",
  "indicadores": {
   "adesoes": 90,
-  "pessoas": 301,
+  "pessoas": 298,
   "arrecadado_adesoes": 23470,
   "doacoes": 10318,
   "total_entradas": 33881.2,
-  "a_receber": 2500,
-  "receita_prevista": 25020,
-  "total_integral": 35654,
-  "custo_buffet": 17205,
+  "a_receber": 2350,
+  "receita_prevista": 24870,
+  "total_integral": 35504,
+  "custo_buffet": 17050,
   "despesas": 5121.66,
-  "quitados": 72,
+  "quitados": 73,
   "em_dia": 6,
-  "atrasados": 12,
+  "atrasados": 11,
   "brindes": 38,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
-  "caixa_apos_buffet": 18133,
+  "caixa_apos_buffet": 18138,
   "devolucoes": 780,
   "saldo_disponivel": 28281.26,
   "saldo_conta": 28281.29,
@@ -29,15 +29,15 @@
  "faixas": [
   {
    "faixa": "Adultos (18+)",
-   "pessoas": 215,
+   "pessoas": 214,
    "valor_unitario": 75,
-   "total": 16125
+   "total": 16050
   },
   {
    "faixa": "Adolescentes (12 a 17)",
-   "pessoas": 27,
+   "pessoas": 25,
    "valor_unitario": 40,
-   "total": 1080
+   "total": 1000
   },
   {
    "faixa": "Crianças (até 11)",
@@ -141,8 +141,8 @@
   {
    "posto": "Ten",
    "nome": "Fagner Bruno da Silva Baptista",
-   "pessoas": 4,
-   "situacao": "PENDENTE",
+   "pessoas": 1,
+   "situacao": "QUITADO",
    "parcelas": 1
   },
   {
