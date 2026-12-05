@@ -3,28 +3,28 @@
  "indicadores": {
   "adesoes": 90,
   "pessoas": 298,
-  "arrecadado_adesoes": 23470,
-  "doacoes": 10318,
-  "total_entradas": 33881.2,
-  "a_receber": 2350,
+  "arrecadado_adesoes": 23620,
+  "doacoes": 10318.0,
+  "total_entradas": 34031.2,
+  "a_receber": 2200,
   "receita_prevista": 24870,
   "total_integral": 35504,
   "custo_buffet": 17050,
   "despesas": 5121.66,
-  "quitados": 73,
+  "quitados": 74,
   "em_dia": 6,
-  "atrasados": 11,
+  "atrasados": 10,
   "brindes": 38,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
-  "caixa_apos_buffet": 18138,
+  "caixa_apos_buffet": 18138.0,
   "devolucoes": 780,
-  "saldo_disponivel": 28281.26,
-  "saldo_conta": 28281.29,
+  "saldo_disponivel": 28431.26,
+  "saldo_conta": 28431.29,
   "saldo_especie": 0,
   "rendimentos": 93.2,
-  "total_arrecadado": 33101.2,
-  "arrecadado_adesoes_liq": 22690
+  "total_arrecadado": 33251.2,
+  "arrecadado_adesoes_liq": 22840
  },
  "faixas": [
   {
@@ -149,8 +149,8 @@
    "posto": "Ten",
    "nome": "José Roberto da Silva Mello",
    "pessoas": 4,
-   "situacao": "PENDENTE",
-   "parcelas": 1
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "Ten",
