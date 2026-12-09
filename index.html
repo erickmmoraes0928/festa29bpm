@@ -95,6 +95,25 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);padding-left:max(
 .fx-cash .side div { background: rgba(255,255,255,.06); border: 1px solid rgba(226,185,85,.28); border-radius: var(--cds-radius); padding: 10px 14px; font-size: var(--cds-font-size-caption); color: #c3cde0; display: flex; justify-content: space-between; gap: 14px; }
 .fx-cash .side b { color: #fff; font-variant-numeric: tabular-nums; }
 @media (max-width: 640px) { .fx-cash { grid-template-columns: 1fr; } .fx-cash .side { min-width: 0; } }
+
+/* --- refinamentos de leitura --- */
+.fx-eyebrow,.fx-tile .k,.fx-cash .k{text-transform:none;letter-spacing:.01em;font-size:.92rem}
+.fx-band{grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:clamp(20px,4vw,56px)}
+.fx-band>.fx-head,.fx-band>.fx-take,.fx-band>.fx-facts{grid-column:1}
+.fx-count{grid-column:2;grid-row:1/4;display:grid;justify-items:center;gap:2px;padding:clamp(14px,2vw,22px) clamp(20px,3vw,34px);border:1px solid rgba(226,184,90,.55);border-radius:calc(var(--cds-radius)*1.5);background:rgba(255,255,255,.05);text-align:center}
+.fx-count .n{font-family:var(--font-anthropic-serif);font-size:clamp(3.4rem,8vw,5.6rem);line-height:.95;color:var(--fx-gold);font-variant-numeric:tabular-nums}
+.fx-count .u{font-size:1.05rem;font-weight:600;color:#fff}
+.fx-count .d{font-size:.86rem;color:#c3cde0;line-height:1.4;max-width:12ch}
+@media (max-width:820px){.fx-band{grid-template-columns:1fr}.fx-count{grid-column:1;grid-row:auto;justify-items:start;text-align:left;grid-template-columns:auto auto 1fr;align-items:baseline;gap:10px}.fx-count .n{font-size:2.6rem}.fx-count .d{max-width:none}}
+.fx-nav{display:flex;flex-wrap:wrap;gap:8px;position:sticky;top:0;z-index:5;padding:10px 0;background:color-mix(in srgb,var(--color-bg) 92%,transparent);backdrop-filter:blur(6px)}
+.fx-nav a{padding:6px 14px;border:1px solid var(--color-border-line);border-radius:999px;color:var(--color-fg);text-decoration:none;font-size:.86rem;background:var(--color-panel)}
+.fx-nav a:hover,.fx-nav a:focus-visible{border-color:var(--fx-gold);outline:2px solid transparent;box-shadow:0 0 0 2px var(--fx-gold)}
+.fx-sec{scroll-margin-top:64px}
+.fx-grid{align-items:start}
+@media (min-width:900px){.fx-tiles{grid-template-columns:repeat(3,1fr)}}
+.fx-tile .v{font-size:clamp(1.9rem,3vw,2.6rem)}
+.fx-prog{height:8px;border-radius:99px;background:color-mix(in srgb,var(--color-fg) 10%,transparent);overflow:hidden;margin-top:6px}
+.fx-prog i{display:block;height:100%;background:var(--color-ok);border-radius:99px}
 </style></head>
 <body>
 
@@ -103,7 +122,7 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);padding-left:max(
     <div class="fx-head">
       <img src="brasao.png" alt="Brasão do 29º BPM">
       <div>
-        <div class="fx-eyebrow">Festa de Fim de Ano · 29º BPM · posição em <span id="fx-data">—</span></div>
+        <div class="fx-eyebrow">Festa de fim de ano do 29º BPM · posição em <span id="fx-data">—</span></div>
         <h1 class="fx-title">Painel de controle da festa</h1>
       </div>
     </div>
@@ -114,13 +133,18 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);padding-left:max(
       <span class="fx-fact"><strong>Local</strong>Espaço Orlandu’s · Haras Orlandus</span>
       <span class="fx-fact"><strong>Show</strong>Matheus Melo · part. Júnior &amp; Gustavo</span>
     </div>
+    <div class="fx-count" aria-live="polite"><span class="n" id="fx-dias">—</span><span class="u" id="fx-dias-u">dias</span><span class="d" id="fx-dias-d">para a festa</span></div>
   </header>
+
+  <nav class="fx-nav" aria-label="Seções do painel">
+    <a href="#financeiro">Financeiro</a><a href="#saidas">Saídas</a><a href="#buffet">Buffet</a><a href="#adesoes">Adesões</a><a href="#apoios">Doações e brindes</a><a href="#estrutura">Estrutura</a>
+  </nav>
 
   <section class="fx-cash" aria-label="Saldo em conta hoje">
     <div>
-      <div class="k">💰 Saldo em conta hoje</div>
+      <div class="k">Saldo em conta hoje</div>
       <div class="v" data-draw="cash-conta">—</div>
-      <div class="s">Conta Itaú da festa, conferido com o extrato do Itaú. Atualizado em <span data-draw="cash-data">—</span>.</div>
+      <div class="s">Conta Itaú da festa, conferida com o extrato de <span data-draw="cash-data">—</span>, mais o Pix de R$ 150 recebido depois do extrato.</div>
     </div>
     <div class="side">
       <div>Em espécie (caixa físico) <b data-draw="cash-esp">—</b></div>
@@ -135,6 +159,7 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);padding-left:max(
       <div class="k">Adesões</div>
       <div class="v" data-draw="ind" data-fmt="int" data-source="indicadores" data-field="valor" data-where="indicador=adesoes">—</div>
       <div class="s"><b data-draw="ind" data-fmt="int" data-source="indicadores" data-field="valor" data-where="indicador=pessoas">—</b> pessoas com as famílias</div>
+      <div class="fx-prog" title="Adesões quitadas"><i id="fx-prog-i" style="width:0"></i></div><div class="s"><b id="fx-prog-t">—</b> adesões quitadas</div>
     </div>
     <div class="fx-tile">
       <div class="k">Total arrecadado</div>
@@ -154,7 +179,7 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);padding-left:max(
     <div class="fx-tile">
       <div class="k">Buffet estimado</div>
       <div class="v" data-draw="ind" data-fmt="brl" data-source="indicadores" data-field="valor" data-where="indicador=custo_buffet">—</div>
-      <div class="s">R$ 75 adulto, R$ 40 adolescente de 12 a 17 anos, grátis até 11 anos. Há ainda um crédito de <b data-draw="ind" data-fmt="int" data-source="indicadores" data-field="valor" data-where="indicador=credito_salgados">—</b> salgados já pagos, sobra do aniversário de 18/09 (Buffet Lucilia Brandi), sem custo adicional. Outros 300 já foram usados no café da manhã do Dia do Veterano.</div>
+      <div class="s">R$ 75 adulto, R$ 40 adolescente de 12 a 17 anos, grátis até 11 anos.</div>
     </div>
     <div class="fx-tile">
       <div class="k">Caixa previsto após o buffet</div>
@@ -226,7 +251,7 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);padding-left:max(
       </div>
       <div class="fx-card">
         <h3>Custo do buffet por faixa</h3>
-        <p class="fx-note">Orçamento fechado com o buffet em 28/10. Bebidas não estão incluídas.</p>
+        <p class="fx-note">Orçamento fechado com o buffet em 28/10. Bebidas não estão incluídas. Há ainda um crédito de <b data-draw="ind" data-fmt="int" data-source="indicadores" data-field="valor" data-where="indicador=credito_salgados">—</b> salgados já pagos, sobra do aniversário de 18/09 (Buffet Lucilia Brandi), sem custo adicional. Outros 300 já foram usados no café da manhã do Dia do Veterano.</p>
         <div class="fx-tbl-wrap">
           <table class="fx-tbl" data-source="faixas" data-row-key="faixa">
             <thead><tr><th data-field="faixa">Faixa</th><th data-field="pessoas" class="num">Pessoas</th><th data-field="valor_unitario" class="num">Por pessoa</th><th data-field="total" class="num">Total</th></tr></thead>
@@ -240,7 +265,7 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);padding-left:max(
   <section class="fx-sec" id="adesoes">
     <h2 class="fx-h2">Adesões por posto e graduação</h2>
     <div class="fx-card">
-      <p class="fx-note">Pessoas = o policial mais os familiares que vão com ele. Parcelas pagas de um total de 3.</p>
+      <p class="fx-note">Pessoas = o policial mais os familiares que vão com ele. Parcelas pagas de um total de 3. Role a lista para ver todas as adesões.</p>
       <p class="fx-note"><b>Observação:</b> a Sd Jéssica Simões Coelho tem 1 convidado extra (fora da família conjugal), que já está pago e incluído na contagem de pessoas.</p>
       <div class="fx-tbl-wrap fx-tall">
         <table class="fx-tbl" data-source="adesoes" data-row-key="nome">
@@ -257,7 +282,7 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);padding-left:max(
       <div class="fx-card">
         <h3>Doações em dinheiro</h3>
         <p class="fx-note">Recebidas e prometidas. O cheque do Péricles ainda vai ser depositado.</p>
-        <div class="fx-tbl-wrap">
+        <div class="fx-tbl-wrap fx-tall">
           <table class="fx-tbl" data-source="doacoes" data-row-key="doador">
             <thead><tr><th data-field="doador">Doador</th><th data-field="situacao">Situação</th><th data-field="forma">Forma</th><th data-field="valor" class="num">Valor</th></tr></thead>
             <tbody data-draw="tab-doacoes"></tbody>
@@ -267,7 +292,7 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);padding-left:max(
       <div class="fx-card">
         <h3>Brindes para o sorteio (adultos)</h3>
         <p class="fx-note"><b data-draw="ind" data-fmt="int" data-source="indicadores" data-field="valor" data-where="indicador=brindes_adultos">—</b> brindes para adultos: <b data-draw="ind" data-fmt="int" data-source="indicadores" data-field="valor" data-where="indicador=brindes_recebidos">—</b> já recebidos e <b data-draw="ind" data-fmt="int" data-source="indicadores" data-field="valor" data-where="indicador=brindes">—</b> aguardando a entrega. Os brinquedos das crianças são contados à parte: <b data-draw="ind" data-fmt="int" data-source="indicadores" data-field="valor" data-where="indicador=presentes_criancas">—</b> peças recebidas.</p>
-        <div class="fx-tbl-wrap">
+        <div class="fx-tbl-wrap fx-tall">
           <table class="fx-tbl" data-source="brindes" data-row-key="doador">
             <thead><tr><th data-field="doador">Doador</th><th data-field="itens">Itens</th><th data-field="qtd" class="num">Qtd</th></tr></thead>
             <tbody data-draw="tab-brindes"></tbody>
@@ -349,6 +374,10 @@ const fill=(sel,rows,fn)=>document.querySelectorAll('[data-draw="'+sel+'"]').for
 fetch('dados.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(D=>{
  const I=D.indicadores;
  document.getElementById('fx-data').textContent=D.atualizado_em;
+ (function(){const ev=new Date('2026-12-23T15:00:00-03:00');const ms=ev-new Date();const n=document.getElementById('fx-dias');
+  if(ms<=0){n.textContent='Hoje';document.getElementById('fx-dias-u').textContent='';document.getElementById('fx-dias-d').textContent='é a festa';return;}
+  const dias=Math.ceil(ms/864e5);n.textContent=dias;document.getElementById('fx-dias-u').textContent=dias===1?'dia':'dias';})();
+ (function(){const a=Number(I.adesoes||0),q=Number(I.quitados||0);if(a){document.getElementById('fx-prog-i').style.width=(q/a*100)+'%';document.getElementById('fx-prog-t').textContent=q+' de '+a;}})();
  document.querySelectorAll('[data-draw="ind"]').forEach(el=>{const k=new URLSearchParams(el.dataset.where).get('indicador');el.textContent=(k in I)?fmt(Number(I[k]),el.dataset.fmt):'—';});
  document.querySelectorAll('[data-draw="fin"]').forEach(el=>bars(el,[
   ['receita_prevista','Adesões com pagamento integral',C[4]],['arrecadado_adesoes_liq','Arrecadado com adesões',C[0]],
