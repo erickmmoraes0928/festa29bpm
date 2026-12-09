@@ -10,7 +10,7 @@
   "receita_prevista": 30630,
   "total_integral": 41098.0,
   "custo_buffet": 20640,
-  "despesas": 5121.66,
+  "despesas": 5241.66,
   "quitados": 103,
   "em_dia": 0,
   "atrasados": 6,
@@ -1151,6 +1151,13 @@
    "forma": "Pix",
    "valor": 500,
    "doc": "Comprovante a anexar"
+  },
+  {
+   "data": "07/12",
+   "desc": "Adiantamento de insumos da festa",
+   "forma": "Pix",
+   "valor": 120,
+   "doc": "Extrato Itaú (notas a anexar)"
   }
  ],
  "a_pagar": [
