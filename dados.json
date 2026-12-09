@@ -1,37 +1,37 @@
 {
- "atualizado_em": "05/12/2026",
+ "atualizado_em": "09/12/2026",
  "indicadores": {
-  "adesoes": 107,
-  "pessoas": 355,
-  "arrecadado_adesoes": 29900,
+  "adesoes": 108,
+  "pessoas": 356,
+  "arrecadado_adesoes": 30300,
   "doacoes": 10318.0,
-  "total_entradas": 40311.2,
-  "a_receber": 1110,
-  "receita_prevista": 30060,
-  "total_integral": 40694,
-  "custo_buffet": 20445,
+  "total_entradas": 40713.72,
+  "a_receber": 710,
+  "receita_prevista": 30210,
+  "total_integral": 40528.0,
+  "custo_buffet": 20520,
   "despesas": 5121.66,
-  "quitados": 98,
+  "quitados": 101,
   "em_dia": 0,
-  "atrasados": 9,
+  "atrasados": 7,
   "brindes": 38,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
-  "caixa_apos_buffet": 19933.0,
+  "caixa_apos_buffet": 20008.0,
   "devolucoes": 780,
-  "saldo_disponivel": 34591.26,
-  "saldo_conta": 34591.29,
+  "saldo_disponivel": 36523.78,
+  "saldo_conta": 36523.81,
   "saldo_especie": 0,
-  "rendimentos": 93.2,
-  "total_arrecadado": 39531.2,
-  "arrecadado_adesoes_liq": 29120
+  "rendimentos": 95.72,
+  "total_arrecadado": 39933.72,
+  "arrecadado_adesoes_liq": 29520
  },
  "faixas": [
   {
    "faixa": "Adultos (18+)",
-   "pessoas": 255,
+   "pessoas": 256,
    "valor_unitario": 75,
-   "total": 19125
+   "total": 19200
   },
   {
    "faixa": "Adolescentes (12 a 17)",
@@ -87,7 +87,7 @@
    "nome": "Thomaz Costa Menezes",
    "pessoas": 3,
    "situacao": "PENDENTE",
-   "parcelas": 1
+   "parcelas": 2
   },
   {
    "posto": "Cap",
@@ -280,6 +280,13 @@
   },
   {
    "posto": "ST",
+   "nome": "Landia Garcia da Silva",
+   "pessoas": 1,
+   "situacao": "QUITADO",
+   "parcelas": 1
+  },
+  {
+   "posto": "ST",
    "nome": "Luciano Nascimento Roli",
    "pessoas": 5,
    "situacao": "QUITADO",
@@ -345,8 +352,8 @@
    "posto": "ST",
    "nome": "Rodrigo da Silva Oliveira",
    "pessoas": 4,
-   "situacao": "PENDENTE",
-   "parcelas": 2
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "ST",
@@ -716,8 +723,8 @@
    "posto": "Sgt",
    "nome": "Vanessa de Freitas da Costa Lemos",
    "pessoas": 4,
-   "situacao": "PENDENTE",
-   "parcelas": 1
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "Sgt",
