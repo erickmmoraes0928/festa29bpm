@@ -2,14 +2,14 @@
  "atualizado_em": "09/12/2026",
  "indicadores": {
   "adesoes": 114,
-  "pessoas": 375,
+  "pessoas": 367,
   "arrecadado_adesoes": 32430,
   "doacoes": 10468.0,
   "total_entradas": 42993.72,
   "a_receber": 320,
   "receita_prevista": 31970,
   "total_integral": 42438.0,
-  "custo_buffet": 21510,
+  "custo_buffet": 21025,
   "despesas": 5241.66,
   "quitados": 110,
   "em_dia": 0,
@@ -17,7 +17,7 @@
   "brindes": 36,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
-  "caixa_apos_buffet": 20928.0,
+  "caixa_apos_buffet": 21413.0,
   "devolucoes": 780,
   "saldo_disponivel": 36973.78,
   "saldo_conta": 36673.81,
@@ -27,24 +27,25 @@
   "arrecadado_adesoes_liq": 31650,
   "brindes_adultos": 51,
   "brindes_recebidos": 15,
-  "presentes_criancas": 71
+  "presentes_criancas": 71,
+  "criancas": 68
  },
  "faixas": [
   {
    "faixa": "Adultos (18+)",
-   "pessoas": 266,
+   "pessoas": 259,
    "valor_unitario": 75,
-   "total": 19950
+   "total": 19425
   },
   {
    "faixa": "Adolescentes (12 a 17)",
-   "pessoas": 39,
+   "pessoas": 40,
    "valor_unitario": 40,
-   "total": 1560
+   "total": 1600
   },
   {
    "faixa": "Crianças (até 11)",
-   "pessoas": 70,
+   "pessoas": 68,
    "valor_unitario": 0,
    "total": 0
   }
@@ -53,14 +54,14 @@
   {
    "posto": "Ten-Cel",
    "nome": "Michelle Santos Marcolongo Campos",
-   "pessoas": 5,
+   "pessoas": 4,
    "situacao": "QUITADO",
    "parcelas": 3
   },
   {
    "posto": "Ten-Cel",
    "nome": "Ronaldo Salgado Claudino",
-   "pessoas": 4,
+   "pessoas": 3,
    "situacao": "QUITADO",
    "parcelas": 3
   },
@@ -81,7 +82,7 @@
   {
    "posto": "Maj",
    "nome": "Luciano da Silva Souza",
-   "pessoas": 5,
+   "pessoas": 2,
    "situacao": "QUITADO",
    "parcelas": 3
   },
@@ -130,7 +131,7 @@
   {
    "posto": "Ten",
    "nome": "Claudinei Dias Barbosa",
-   "pessoas": 3,
+   "pessoas": 2,
    "situacao": "QUITADO",
    "parcelas": 3
   },
@@ -242,7 +243,7 @@
   {
    "posto": "ST",
    "nome": "Edmar Reis Branquinho Finamor",
-   "pessoas": 6,
+   "pessoas": 5,
    "situacao": "QUITADO",
    "parcelas": 3
   },
@@ -739,7 +740,7 @@
   {
    "posto": "Sgt",
    "nome": "Silvana Rodrigues Campos",
-   "pessoas": 4,
+   "pessoas": 3,
    "situacao": "QUITADO",
    "parcelas": 3
   },
