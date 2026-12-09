@@ -1,47 +1,47 @@
 {
  "atualizado_em": "09/12/2026",
  "indicadores": {
-  "adesoes": 109,
-  "pessoas": 360,
-  "arrecadado_adesoes": 30780,
+  "adesoes": 110,
+  "pessoas": 364,
+  "arrecadado_adesoes": 31080,
   "doacoes": 10468.0,
-  "total_entradas": 41343.72,
+  "total_entradas": 41643.72,
   "a_receber": 620,
-  "receita_prevista": 30620,
-  "total_integral": 41088.0,
-  "custo_buffet": 20640,
+  "receita_prevista": 30920,
+  "total_integral": 41388.0,
+  "custo_buffet": 20830,
   "despesas": 5241.66,
-  "quitados": 104,
+  "quitados": 105,
   "em_dia": 0,
   "atrasados": 5,
   "brindes": 38,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
-  "caixa_apos_buffet": 20448.0,
+  "caixa_apos_buffet": 20558.0,
   "devolucoes": 780,
-  "saldo_disponivel": 36523.78,
+  "saldo_disponivel": 36823.78,
   "saldo_conta": 36523.81,
   "saldo_especie": 0,
   "rendimentos": 95.72,
-  "total_arrecadado": 40563.72,
-  "arrecadado_adesoes_liq": 30000
+  "total_arrecadado": 40863.72,
+  "arrecadado_adesoes_liq": 30300
  },
  "faixas": [
   {
    "faixa": "Adultos (18+)",
-   "pessoas": 256,
+   "pessoas": 258,
    "valor_unitario": 75,
-   "total": 19200
+   "total": 19350
   },
   {
    "faixa": "Adolescentes (12 a 17)",
-   "pessoas": 36,
+   "pessoas": 37,
    "valor_unitario": 40,
-   "total": 1440
+   "total": 1480
   },
   {
    "faixa": "Crianças (até 11)",
-   "pessoas": 68,
+   "pessoas": 69,
    "valor_unitario": 0,
    "total": 0
   }
@@ -434,6 +434,13 @@
   },
   {
    "posto": "Sgt",
+   "nome": "Curty (nome completo a confirmar)",
+   "pessoas": 3,
+   "situacao": "QUITADO",
+   "parcelas": 3
+  },
+  {
+   "posto": "Sgt",
    "nome": "Daniel Franca de Oliveira",
    "pessoas": 1,
    "situacao": "QUITADO",
@@ -792,7 +799,7 @@
   {
    "posto": "Sd",
    "nome": "Matheus Henrique Motta Ribeiro",
-   "pessoas": 3,
+   "pessoas": 4,
    "situacao": "QUITADO",
    "parcelas": 3
   },
