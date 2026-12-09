@@ -9,7 +9,7 @@
   "a_receber": 320,
   "receita_prevista": 31970,
   "total_integral": 42438.0,
-  "custo_buffet": 21025,
+  "custo_buffet": 20990,
   "despesas": 5241.66,
   "quitados": 110,
   "em_dia": 0,
@@ -17,7 +17,7 @@
   "brindes": 36,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
-  "caixa_apos_buffet": 21413.0,
+  "caixa_apos_buffet": 21448.0,
   "devolucoes": 780,
   "saldo_disponivel": 36973.78,
   "saldo_conta": 36673.81,
@@ -33,15 +33,15 @@
  "faixas": [
   {
    "faixa": "Adultos (18+)",
-   "pessoas": 259,
+   "pessoas": 258,
    "valor_unitario": 75,
-   "total": 19425
+   "total": 19350
   },
   {
    "faixa": "Adolescentes (12 a 17)",
-   "pessoas": 40,
+   "pessoas": 41,
    "valor_unitario": 40,
-   "total": 1600
+   "total": 1640
   },
   {
    "faixa": "Crianças (até 11)",
