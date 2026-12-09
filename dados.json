@@ -1,47 +1,47 @@
 {
  "atualizado_em": "09/12/2026",
  "indicadores": {
-  "adesoes": 110,
-  "pessoas": 364,
-  "arrecadado_adesoes": 31080,
+  "adesoes": 114,
+  "pessoas": 377,
+  "arrecadado_adesoes": 32430,
   "doacoes": 10468.0,
-  "total_entradas": 41643.72,
-  "a_receber": 620,
-  "receita_prevista": 30920,
-  "total_integral": 41388.0,
-  "custo_buffet": 20830,
+  "total_entradas": 42993.72,
+  "a_receber": 470,
+  "receita_prevista": 32120,
+  "total_integral": 42588.0,
+  "custo_buffet": 21625,
   "despesas": 5241.66,
-  "quitados": 105,
+  "quitados": 110,
   "em_dia": 0,
-  "atrasados": 5,
+  "atrasados": 4,
   "brindes": 38,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
-  "caixa_apos_buffet": 20558.0,
+  "caixa_apos_buffet": 20963.0,
   "devolucoes": 780,
-  "saldo_disponivel": 36823.78,
-  "saldo_conta": 36523.81,
+  "saldo_disponivel": 36973.78,
+  "saldo_conta": 36673.81,
   "saldo_especie": 0,
   "rendimentos": 95.72,
-  "total_arrecadado": 40863.72,
-  "arrecadado_adesoes_liq": 30300
+  "total_arrecadado": 42213.72,
+  "arrecadado_adesoes_liq": 31650
  },
  "faixas": [
   {
    "faixa": "Adultos (18+)",
-   "pessoas": 258,
+   "pessoas": 267,
    "valor_unitario": 75,
-   "total": 19350
+   "total": 20025
   },
   {
    "faixa": "Adolescentes (12 a 17)",
-   "pessoas": 37,
+   "pessoas": 40,
    "valor_unitario": 40,
-   "total": 1480
+   "total": 1600
   },
   {
    "faixa": "Crianças (até 11)",
-   "pessoas": 69,
+   "pessoas": 70,
    "valor_unitario": 0,
    "total": 0
   }
@@ -175,6 +175,13 @@
   },
   {
    "posto": "ST",
+   "nome": "Adriano de Almeida",
+   "pessoas": 4,
+   "situacao": "QUITADO",
+   "parcelas": 3
+  },
+  {
+   "posto": "ST",
    "nome": "Agnaldo da Silva Ferreira",
    "pessoas": 3,
    "situacao": "QUITADO",
@@ -184,6 +191,13 @@
    "posto": "ST",
    "nome": "Alexandre Soares Teixeira",
    "pessoas": 4,
+   "situacao": "QUITADO",
+   "parcelas": 3
+  },
+  {
+   "posto": "ST",
+   "nome": "Antonio Carlos (sobrenome a confirmar)",
+   "pessoas": 2,
    "situacao": "QUITADO",
    "parcelas": 3
   },
@@ -256,6 +270,13 @@
    "pessoas": 1,
    "situacao": "QUITADO",
    "parcelas": 1
+  },
+  {
+   "posto": "ST",
+   "nome": "Isac Pereira de (sobrenome a completar)",
+   "pessoas": 4,
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "ST",
@@ -379,6 +400,13 @@
   {
    "posto": "Sgt",
    "nome": "Adriana Werlick Alves",
+   "pessoas": 3,
+   "situacao": "QUITADO",
+   "parcelas": 3
+  },
+  {
+   "posto": "Sgt",
+   "nome": "Alcindo Botelho Costa",
    "pessoas": 3,
    "situacao": "QUITADO",
    "parcelas": 3
@@ -604,8 +632,8 @@
    "posto": "Sgt",
    "nome": "Michelle Pimenta Martins",
    "pessoas": 4,
-   "situacao": "PENDENTE",
-   "parcelas": 1
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "Sgt",
