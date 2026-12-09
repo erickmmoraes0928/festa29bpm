@@ -2,36 +2,36 @@
  "atualizado_em": "05/12/2026",
  "indicadores": {
   "adesoes": 107,
-  "pessoas": 353,
-  "arrecadado_adesoes": 29600,
+  "pessoas": 355,
+  "arrecadado_adesoes": 29900,
   "doacoes": 10318.0,
-  "total_entradas": 40011.2,
-  "a_receber": 1260,
-  "receita_prevista": 29910,
-  "total_integral": 40844,
-  "custo_buffet": 20370,
+  "total_entradas": 40311.2,
+  "a_receber": 1110,
+  "receita_prevista": 30060,
+  "total_integral": 40694,
+  "custo_buffet": 20445,
   "despesas": 5121.66,
-  "quitados": 97,
+  "quitados": 98,
   "em_dia": 0,
-  "atrasados": 10,
+  "atrasados": 9,
   "brindes": 38,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
-  "caixa_apos_buffet": 19858.0,
+  "caixa_apos_buffet": 19933.0,
   "devolucoes": 780,
   "saldo_disponivel": 34591.26,
   "saldo_conta": 34591.29,
   "saldo_especie": 0,
   "rendimentos": 93.2,
-  "total_arrecadado": 39231.2,
-  "arrecadado_adesoes_liq": 28820
+  "total_arrecadado": 39531.2,
+  "arrecadado_adesoes_liq": 29120
  },
  "faixas": [
   {
    "faixa": "Adultos (18+)",
-   "pessoas": 254,
+   "pessoas": 255,
    "valor_unitario": 75,
-   "total": 19050
+   "total": 19125
   },
   {
    "faixa": "Adolescentes (12 a 17)",
@@ -41,7 +41,7 @@
   },
   {
    "faixa": "Crianças (até 11)",
-   "pessoas": 66,
+   "pessoas": 67,
    "valor_unitario": 0,
    "total": 0
   }
@@ -225,7 +225,7 @@
   {
    "posto": "ST",
    "nome": "Elindomar Fernandes de Almeida",
-   "pessoas": 1,
+   "pessoas": 3,
    "situacao": "QUITADO",
    "parcelas": 3
   },
@@ -324,8 +324,8 @@
    "posto": "ST",
    "nome": "R. Garcia",
    "pessoas": 2,
-   "situacao": "PENDENTE",
-   "parcelas": 1
+   "situacao": "QUITADO",
+   "parcelas": 3
   },
   {
    "posto": "ST",
