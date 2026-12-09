@@ -283,7 +283,7 @@
   },
   {
    "posto": "ST",
-   "nome": "Isac Pereira de (sobrenome a completar)",
+   "nome": "Isac Pereira de Carvalho",
    "pessoas": 4,
    "situacao": "QUITADO",
    "parcelas": 3
@@ -465,13 +465,6 @@
   },
   {
    "posto": "Sgt",
-   "nome": "Curty (nome completo a confirmar)",
-   "pessoas": 3,
-   "situacao": "QUITADO",
-   "parcelas": 3
-  },
-  {
-   "posto": "Sgt",
    "nome": "Daniel Franca de Oliveira",
    "pessoas": 1,
    "situacao": "QUITADO",
@@ -572,6 +565,13 @@
    "posto": "Sgt",
    "nome": "Jeferson da Silva Dias",
    "pessoas": 4,
+   "situacao": "QUITADO",
+   "parcelas": 3
+  },
+  {
+   "posto": "Sgt",
+   "nome": "José Manoel Curty Marinho",
+   "pessoas": 3,
    "situacao": "QUITADO",
    "parcelas": 3
   },
