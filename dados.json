@@ -1,37 +1,37 @@
 {
  "atualizado_em": "09/12/2026",
  "indicadores": {
-  "adesoes": 108,
-  "pessoas": 356,
-  "arrecadado_adesoes": 30300,
-  "doacoes": 10318.0,
-  "total_entradas": 40713.72,
+  "adesoes": 109,
+  "pessoas": 360,
+  "arrecadado_adesoes": 30720,
+  "doacoes": 10468.0,
+  "total_entradas": 41283.72,
   "a_receber": 710,
-  "receita_prevista": 30210,
-  "total_integral": 40528.0,
-  "custo_buffet": 20520,
+  "receita_prevista": 30630,
+  "total_integral": 41098.0,
+  "custo_buffet": 20745,
   "despesas": 5121.66,
-  "quitados": 101,
+  "quitados": 102,
   "em_dia": 0,
   "atrasados": 7,
   "brindes": 38,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
-  "caixa_apos_buffet": 20008.0,
+  "caixa_apos_buffet": 20353.0,
   "devolucoes": 780,
   "saldo_disponivel": 36523.78,
   "saldo_conta": 36523.81,
   "saldo_especie": 0,
   "rendimentos": 95.72,
-  "total_arrecadado": 39933.72,
-  "arrecadado_adesoes_liq": 29520
+  "total_arrecadado": 40503.72,
+  "arrecadado_adesoes_liq": 29940
  },
  "faixas": [
   {
    "faixa": "Adultos (18+)",
-   "pessoas": 256,
+   "pessoas": 259,
    "valor_unitario": 75,
-   "total": 19200
+   "total": 19425
   },
   {
    "faixa": "Adolescentes (12 a 17)",
@@ -41,7 +41,7 @@
   },
   {
    "faixa": "Crianças (até 11)",
-   "pessoas": 67,
+   "pessoas": 68,
    "valor_unitario": 0,
    "total": 0
   }
@@ -113,7 +113,7 @@
   {
    "posto": "Ten",
    "nome": "Aguimar Fernandes de Abreu Junior",
-   "pessoas": 5,
+   "pessoas": 6,
    "situacao": "QUITADO",
    "parcelas": 3
   },
@@ -791,6 +791,13 @@
   },
   {
    "posto": "Sd",
+   "nome": "Matheus Henrique Motta Ribeiro",
+   "pessoas": 3,
+   "situacao": "QUITADO",
+   "parcelas": 3
+  },
+  {
+   "posto": "Sd",
    "nome": "Osorio Junio Candido da Silva",
    "pessoas": 2,
    "situacao": "QUITADO",
@@ -908,16 +915,22 @@
    "situacao": "Recebida"
   },
   {
-   "doador": "Dandy",
-   "valor": 500,
-   "forma": "A definir",
-   "situacao": "Prometida"
+   "doador": "1ª Cia (29º BPM)",
+   "valor": 150,
+   "forma": "Pix",
+   "situacao": "Recebida"
   },
   {
-   "doador": "Gileard – Russo Motos",
-   "valor": null,
-   "forma": "A definir",
-   "situacao": "Prometida"
+   "doador": "Dandy Eletro",
+   "valor": 500,
+   "forma": "Pix",
+   "situacao": "Recebida"
+  },
+  {
+   "doador": "Russo Motos",
+   "valor": 150,
+   "forma": "Pix",
+   "situacao": "Recebida"
   }
  ],
  "brindes": [
