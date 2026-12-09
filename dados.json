@@ -14,7 +14,7 @@
   "quitados": 110,
   "em_dia": 0,
   "atrasados": 4,
-  "brindes": 35,
+  "brindes": 36,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
   "caixa_apos_buffet": 20928.0,
@@ -24,7 +24,10 @@
   "saldo_especie": 0,
   "rendimentos": 95.72,
   "total_arrecadado": 42213.72,
-  "arrecadado_adesoes_liq": 31650
+  "arrecadado_adesoes_liq": 31650,
+  "brindes_adultos": 51,
+  "brindes_recebidos": 15,
+  "presentes_criancas": 71
  },
  "faixas": [
   {
@@ -1080,8 +1083,8 @@
   {
    "doador": "Loja Havaianas",
    "empresa": "Loja",
-   "itens": "2 pares de Havaianas",
-   "qtd": 1
+   "itens": "Havaianas (2 brindes)",
+   "qtd": 2
   },
   {
    "doador": "Vest Center",
