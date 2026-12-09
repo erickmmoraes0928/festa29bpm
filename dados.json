@@ -3,17 +3,17 @@
  "indicadores": {
   "adesoes": 109,
   "pessoas": 360,
-  "arrecadado_adesoes": 30720,
+  "arrecadado_adesoes": 30780,
   "doacoes": 10468.0,
-  "total_entradas": 41283.72,
-  "a_receber": 710,
+  "total_entradas": 41343.72,
+  "a_receber": 650,
   "receita_prevista": 30630,
   "total_integral": 41098.0,
   "custo_buffet": 20745,
   "despesas": 5121.66,
-  "quitados": 102,
+  "quitados": 103,
   "em_dia": 0,
-  "atrasados": 7,
+  "atrasados": 6,
   "brindes": 38,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
@@ -23,8 +23,8 @@
   "saldo_conta": 36523.81,
   "saldo_especie": 0,
   "rendimentos": 95.72,
-  "total_arrecadado": 40503.72,
-  "arrecadado_adesoes_liq": 29940
+  "total_arrecadado": 40563.72,
+  "arrecadado_adesoes_liq": 30000
  },
  "faixas": [
   {
@@ -646,7 +646,7 @@
    "posto": "Sgt",
    "nome": "Renato Machado da Costa",
    "pessoas": 5,
-   "situacao": "PENDENTE",
+   "situacao": "QUITADO",
    "parcelas": 3
   },
   {
