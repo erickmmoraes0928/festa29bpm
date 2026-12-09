@@ -14,7 +14,7 @@
   "quitados": 110,
   "em_dia": 0,
   "atrasados": 4,
-  "brindes": 38,
+  "brindes": 35,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
   "caixa_apos_buffet": 20963.0,
@@ -1070,6 +1070,24 @@
    "empresa": "",
    "itens": "Sanduicheiras elétricas (4), coolers (4), jarra elétrica, conjunto de taças, torradeira",
    "qtd": 11
+  },
+  {
+   "doador": "Mirim Motos",
+   "empresa": "Segundo capacete (via ST Edgar Matos de Freitas)",
+   "itens": "Capacete",
+   "qtd": 1
+  },
+  {
+   "doador": "Loja Havaianas",
+   "empresa": "Loja",
+   "itens": "2 pares de Havaianas",
+   "qtd": 1
+  },
+  {
+   "doador": "Vest Center",
+   "empresa": "Loja",
+   "itens": "Kit boné e meia",
+   "qtd": 1
   }
  ],
  "bebidas": [
