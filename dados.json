@@ -2,29 +2,29 @@
  "atualizado_em": "09/12/2026",
  "indicadores": {
   "adesoes": 116,
-  "pessoas": 369,
+  "pessoas": 367,
   "arrecadado_adesoes": 33010,
   "doacoes": 10468.0,
   "total_entradas": 43574.39,
-  "a_receber": 60,
-  "receita_prevista": 32270,
-  "total_integral": 42738.0,
-  "custo_buffet": 21035,
+  "a_receber": 0,
+  "receita_prevista": 32120,
+  "total_integral": 42588.0,
+  "custo_buffet": 20920,
   "despesas": 5241.66,
-  "quitados": 115,
+  "quitados": 116,
   "em_dia": 0,
-  "atrasados": 1,
+  "atrasados": 0,
   "brindes": 36,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
-  "caixa_apos_buffet": 21703.0,
-  "devolucoes": 780,
+  "caixa_apos_buffet": 21668.0,
+  "devolucoes": 870,
   "saldo_disponivel": 37464.45,
   "saldo_conta": 37164.48,
   "saldo_especie": 300,
   "rendimentos": 96.39,
-  "total_arrecadado": 42794.39,
-  "arrecadado_adesoes_liq": 32230,
+  "total_arrecadado": 42704.39,
+  "arrecadado_adesoes_liq": 32140,
   "brindes_adultos": 51,
   "brindes_recebidos": 15,
   "presentes_criancas": 71,
@@ -33,15 +33,15 @@
  "faixas": [
   {
    "faixa": "Adultos (18+)",
-   "pessoas": 257,
+   "pessoas": 256,
    "valor_unitario": 75,
-   "total": 19275
+   "total": 19200
   },
   {
    "faixa": "Adolescentes (12 a 17)",
-   "pessoas": 44,
+   "pessoas": 43,
    "valor_unitario": 40,
-   "total": 1760
+   "total": 1720
   },
   {
    "faixa": "Crianças (até 11)",
@@ -460,8 +460,8 @@
   {
    "posto": "Sgt",
    "nome": "Bruno Suzano da Silva",
-   "pessoas": 3,
-   "situacao": "PENDENTE",
+   "pessoas": 1,
+   "situacao": "QUITADO",
    "parcelas": 2
   },
   {
@@ -1217,6 +1217,13 @@
    "doc": "Extrato Itaú (comprovante a anexar)"
   },
   {
+   "data": "09/12",
+   "desc": "Devolução por mudança de adesão familiar para individual",
+   "forma": "Pix",
+   "valor": 90,
+   "doc": "Extrato Itaú"
+  },
+  {
    "data": "05/12",
    "desc": "DJ da festa",
    "forma": "Pix",
@@ -1243,7 +1250,7 @@
    "situacao": "Adiantamento de R$ 200 já pago (24/11). 4 barris de chopp claro de bonificação; barris consignados (R$ 420) pagos só se forem usados"
   }
  ],
- "extrato_data": "09/12/2026",
+ "extrato_data": "10/12/2026, às 14h01",
  "cerveja": {
   "preco_latao": 4.5,
   "preco_litrao": 5.4,
