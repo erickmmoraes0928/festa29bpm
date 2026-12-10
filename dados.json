@@ -14,7 +14,7 @@
   "quitados": 116,
   "em_dia": 0,
   "atrasados": 0,
-  "brindes": 49,
+  "brindes": 51,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
   "caixa_apos_buffet": 21688.0,
@@ -25,7 +25,7 @@
   "rendimentos": 96.39,
   "total_arrecadado": 42704.39,
   "arrecadado_adesoes_liq": 32120,
-  "brindes_adultos": 65,
+  "brindes_adultos": 67,
   "brindes_recebidos": 16,
   "presentes_criancas": 71,
   "criancas": 68
@@ -1129,6 +1129,12 @@
    "doador": "Lojas Braga",
    "empresa": "Loja",
    "itens": "Jogos de sobremesa (2 brindes)",
+   "qtd": 2
+  },
+  {
+   "doador": "Drogaria Moderna",
+   "empresa": "Loja",
+   "itens": "Cestas de produtos (2 brindes)",
    "qtd": 2
   }
  ],
