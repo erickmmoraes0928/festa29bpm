@@ -9,7 +9,7 @@
   "a_receber": 60,
   "receita_prevista": 32270,
   "total_integral": 42738.0,
-  "custo_buffet": 21140,
+  "custo_buffet": 21035,
   "despesas": 5241.66,
   "quitados": 115,
   "em_dia": 0,
@@ -17,7 +17,7 @@
   "brindes": 36,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
-  "caixa_apos_buffet": 21598.0,
+  "caixa_apos_buffet": 21703.0,
   "devolucoes": 780,
   "saldo_disponivel": 37464.45,
   "saldo_conta": 37164.48,
@@ -33,15 +33,15 @@
  "faixas": [
   {
    "faixa": "Adultos (18+)",
-   "pessoas": 260,
+   "pessoas": 257,
    "valor_unitario": 75,
-   "total": 19500
+   "total": 19275
   },
   {
    "faixa": "Adolescentes (12 a 17)",
-   "pessoas": 41,
+   "pessoas": 44,
    "valor_unitario": 40,
-   "total": 1640
+   "total": 1760
   },
   {
    "faixa": "Crianças (até 11)",
@@ -1243,7 +1243,7 @@
    "situacao": "Adiantamento de R$ 200 já pago (24/11). 4 barris de chopp claro de bonificação; barris consignados (R$ 420) pagos só se forem usados"
   }
  ],
- "extrato_data": "10/12/2026, às 14h01",
+ "extrato_data": "09/12/2026",
  "cerveja": {
   "preco_latao": 4.5,
   "preco_litrao": 5.4,
