@@ -1,30 +1,30 @@
 {
  "atualizado_em": "09/12/2026",
  "indicadores": {
-  "adesoes": 114,
-  "pessoas": 367,
-  "arrecadado_adesoes": 32430,
+  "adesoes": 116,
+  "pessoas": 369,
+  "arrecadado_adesoes": 32730,
   "doacoes": 10468.0,
-  "total_entradas": 42993.72,
+  "total_entradas": 43293.72,
   "a_receber": 320,
-  "receita_prevista": 31970,
-  "total_integral": 42438.0,
-  "custo_buffet": 20990,
+  "receita_prevista": 32270,
+  "total_integral": 42738.0,
+  "custo_buffet": 21140,
   "despesas": 5241.66,
-  "quitados": 110,
+  "quitados": 112,
   "em_dia": 0,
   "atrasados": 4,
   "brindes": 36,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
-  "caixa_apos_buffet": 21448.0,
+  "caixa_apos_buffet": 21598.0,
   "devolucoes": 780,
-  "saldo_disponivel": 36973.78,
-  "saldo_conta": 36673.81,
+  "saldo_disponivel": 37273.78,
+  "saldo_conta": 36973.81,
   "saldo_especie": 300,
   "rendimentos": 95.72,
-  "total_arrecadado": 42213.72,
-  "arrecadado_adesoes_liq": 31650,
+  "total_arrecadado": 42513.72,
+  "arrecadado_adesoes_liq": 31950,
   "brindes_adultos": 51,
   "brindes_recebidos": 15,
   "presentes_criancas": 71,
@@ -33,9 +33,9 @@
  "faixas": [
   {
    "faixa": "Adultos (18+)",
-   "pessoas": 258,
+   "pessoas": 260,
    "valor_unitario": 75,
-   "total": 19350
+   "total": 19500
   },
   {
    "faixa": "Adolescentes (12 a 17)",
@@ -204,6 +204,13 @@
    "pessoas": 4,
    "situacao": "QUITADO",
    "parcelas": 3
+  },
+  {
+   "posto": "ST",
+   "nome": "Angelo Márcio Oliveira Souza",
+   "pessoas": 1,
+   "situacao": "QUITADO",
+   "parcelas": 1
   },
   {
    "posto": "ST",
@@ -554,6 +561,13 @@
    "pessoas": 3,
    "situacao": "QUITADO",
    "parcelas": 3
+  },
+  {
+   "posto": "Sgt",
+   "nome": "Ivanildo Ferreira da Silva",
+   "pessoas": 1,
+   "situacao": "QUITADO",
+   "parcelas": 1
   },
   {
    "posto": "Sgt",
