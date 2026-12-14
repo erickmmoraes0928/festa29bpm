@@ -9,7 +9,7 @@
   "a_receber": 120,
   "receita_prevista": 33080,
   "total_integral": 44173.0,
-  "custo_buffet": 22310,
+  "custo_buffet": 22760,
   "despesas": 5241.66,
   "quitados": 118,
   "em_dia": 0,
@@ -17,7 +17,7 @@
   "brindes": 50,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
-  "caixa_apos_buffet": 21863.0,
+  "caixa_apos_buffet": 21413.0,
   "devolucoes": 870,
   "saldo_disponivel": 38919.03,
   "saldo_conta": 38619.06,
@@ -39,13 +39,19 @@
   },
   {
    "faixa": "Margem para convidados (adultos)",
-   "pessoas": 10,
+   "pessoas": 16,
    "valor_unitario": 75,
-   "total": 750
+   "total": 1200
+  },
+  {
+   "faixa": "Margem para convidados (adultos)",
+   "pessoas": 44,
+   "valor_unitario": 75,
+   "total": 1760
   },
   {
    "faixa": "Adolescentes (12 a 17)",
-   "pessoas": 44,
+   "pessoas": 70,
    "valor_unitario": 40,
    "total": 1760
   },
