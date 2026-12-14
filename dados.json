@@ -1,51 +1,51 @@
 {
  "atualizado_em": "09/12/2026",
  "indicadores": {
-  "adesoes": 116,
-  "pessoas": 367,
-  "arrecadado_adesoes": 32990,
+  "adesoes": 119,
+  "pessoas": 376,
+  "arrecadado_adesoes": 33290,
   "doacoes": 10488.0,
-  "total_entradas": 43574.39,
-  "a_receber": 0,
-  "receita_prevista": 32120,
-  "total_integral": 42608.0,
-  "custo_buffet": 20920,
+  "total_entradas": 43874.39,
+  "a_receber": 420,
+  "receita_prevista": 32840,
+  "total_integral": 43328.0,
+  "custo_buffet": 21410,
   "despesas": 5241.66,
-  "quitados": 116,
+  "quitados": 117,
   "em_dia": 0,
-  "atrasados": 0,
+  "atrasados": 2,
   "brindes": 50,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
-  "caixa_apos_buffet": 21688.0,
+  "caixa_apos_buffet": 21918.0,
   "devolucoes": 870,
-  "saldo_disponivel": 37464.45,
-  "saldo_conta": 37164.48,
+  "saldo_disponivel": 37914.45,
+  "saldo_conta": 37614.48,
   "saldo_especie": 300,
   "rendimentos": 96.39,
-  "total_arrecadado": 42704.39,
-  "arrecadado_adesoes_liq": 32120,
+  "total_arrecadado": 43004.39,
+  "arrecadado_adesoes_liq": 32420,
   "brindes_adultos": 66,
   "brindes_recebidos": 16,
   "presentes_criancas": 71,
-  "criancas": 68
+  "criancas": 70
  },
  "faixas": [
   {
    "faixa": "Adultos (18+)",
-   "pessoas": 256,
+   "pessoas": 262,
    "valor_unitario": 75,
-   "total": 19200
+   "total": 19650
   },
   {
    "faixa": "Adolescentes (12 a 17)",
-   "pessoas": 43,
+   "pessoas": 44,
    "valor_unitario": 40,
-   "total": 1720
+   "total": 1760
   },
   {
    "faixa": "Crianças (até 11)",
-   "pessoas": 68,
+   "pessoas": 70,
    "valor_unitario": 0,
    "total": 0
   }
@@ -204,13 +204,6 @@
    "pessoas": 4,
    "situacao": "QUITADO",
    "parcelas": 3
-  },
-  {
-   "posto": "ST",
-   "nome": "Angelo Márcio Oliveira Souza",
-   "pessoas": 1,
-   "situacao": "QUITADO",
-   "parcelas": 1
   },
   {
    "posto": "ST",
@@ -459,6 +452,13 @@
   },
   {
    "posto": "Sgt",
+   "nome": "Azeredo",
+   "pessoas": 4,
+   "situacao": "QUITADO",
+   "parcelas": 3
+  },
+  {
+   "posto": "Sgt",
    "nome": "Bruno Suzano da Silva",
    "pessoas": 1,
    "situacao": "QUITADO",
@@ -662,6 +662,13 @@
   },
   {
    "posto": "Sgt",
+   "nome": "Mota",
+   "pessoas": 1,
+   "situacao": "PENDENTE",
+   "parcelas": 0
+  },
+  {
+   "posto": "Sgt",
    "nome": "Mychel Souza Cruz Alves",
    "pessoas": 4,
    "situacao": "QUITADO",
@@ -680,6 +687,13 @@
    "pessoas": 1,
    "situacao": "QUITADO",
    "parcelas": 1
+  },
+  {
+   "posto": "Sgt",
+   "nome": "Pelizon",
+   "pessoas": 4,
+   "situacao": "PENDENTE",
+   "parcelas": 0
   },
   {
    "posto": "Sgt",
@@ -862,6 +876,13 @@
    "pessoas": 3,
    "situacao": "QUITADO",
    "parcelas": 3
+  },
+  {
+   "posto": "",
+   "nome": "Angelo Márcio Oliveira Souza",
+   "pessoas": 1,
+   "situacao": "QUITADO",
+   "parcelas": 1
   }
  ],
  "doacoes": [
@@ -1274,7 +1295,7 @@
    "situacao": "Adiantamento de R$ 200 já pago (24/11). 4 barris de chopp claro de bonificação; barris consignados (R$ 420) pagos só se forem usados"
   }
  ],
- "extrato_data": "09/12/2026",
+ "extrato_data": "10/12/2026, às 14h01",
  "cerveja": {
   "preco_latao": 4.5,
   "preco_litrao": 5.4,
