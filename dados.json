@@ -663,6 +663,13 @@
   },
   {
    "posto": "Sgt",
+   "nome": "Matheus Henrique Motta Ribeiro",
+   "pessoas": 6,
+   "situacao": "QUITADO",
+   "parcelas": 3
+  },
+  {
+   "posto": "Sgt",
    "nome": "Maxwel de Oliveira Melo",
    "pessoas": 5,
    "situacao": "QUITADO",
@@ -905,13 +912,6 @@
    "pessoas": 2,
    "situacao": "QUITADO",
    "parcelas": 2
-  },
-  {
-   "posto": "Sd",
-   "nome": "Matheus Henrique Motta Ribeiro",
-   "pessoas": 6,
-   "situacao": "QUITADO",
-   "parcelas": 3
   },
   {
    "posto": "Sd",
