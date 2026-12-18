@@ -1425,10 +1425,34 @@
    "obs": "280,5 litros"
   },
   {
+   "item": "Água mineral – galão 20 L",
+   "qtd": 2,
+   "un": "galões",
+   "obs": "40 litros"
+  },
+  {
    "item": "Refrigerante 2 L",
    "qtd": 71,
    "un": "garrafas",
    "obs": "142 litros (12 fardos)"
+  },
+  {
+   "item": "Suco de maracujá",
+   "qtd": 1,
+   "un": "galão",
+   "obs": "20 litros"
+  },
+  {
+   "item": "Suco de caju",
+   "qtd": 1,
+   "un": "galão",
+   "obs": "20 litros"
+  },
+  {
+   "item": "Suco de uva",
+   "qtd": 1,
+   "un": "galão",
+   "obs": "20 litros"
   },
   {
    "item": "Refrigerante 2 L (consignado)",
