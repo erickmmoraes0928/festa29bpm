@@ -9,7 +9,7 @@
   "a_receber": 0,
   "receita_prevista": 34820,
   "total_integral": 46273.0,
-  "custo_buffet": 23740,
+  "custo_buffet": 23815,
   "despesas": 35841.66,
   "quitados": 125,
   "em_dia": 0,
@@ -17,7 +17,7 @@
   "brindes": 50,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
-  "caixa_apos_buffet": 9118.73,
+  "caixa_apos_buffet": 9043.73,
   "devolucoes": 1080,
   "saldo_disponivel": 10858.73,
   "saldo_conta": 10558.76,
@@ -30,7 +30,7 @@
   "presentes_criancas": 71,
   "criancas": 74,
   "buffet_pago": 22000,
-  "buffet_a_pagar": 1740
+  "buffet_a_pagar": 1815
  },
  "faixas": [
   {
@@ -41,9 +41,9 @@
   },
   {
    "faixa": "Margem para convidados (adultos)",
-   "pessoas": 14,
+   "pessoas": 15,
    "valor_unitario": 75,
-   "total": 1050
+   "total": 1125
   },
   {
    "faixa": "Adolescentes (12 a 17)",
@@ -1382,8 +1382,8 @@
  "a_pagar": [
   {
    "item": "Buffet (Victor Festas e Eventos)",
-   "situacao": "Já pago R$ 22.000. Contagem de 18/12: 398 pessoas + 14 vagas de margem (R$ 23.740). Resta R$ 1.740",
-   "valor": 1740
+   "situacao": "Já pago R$ 22.000. Contagem de 18/12: 398 pessoas + 15 vagas de margem (R$ 23.815). Resta R$ 1.815",
+   "valor": 1815
   },
   {
    "item": "Chopp",
