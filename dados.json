@@ -1,5 +1,5 @@
 {
- "atualizado_em": "09/12/2026",
+ "atualizado_em": "18/12/2026",
  "indicadores": {
   "adesoes": 119,
   "pessoas": 380,
@@ -10,17 +10,17 @@
   "receita_prevista": 33320,
   "total_integral": 44413.0,
   "custo_buffet": 22760,
-  "despesas": 5241.66,
+  "despesas": 35841.66,
   "quitados": 118,
   "em_dia": 0,
   "atrasados": 1,
   "brindes": 50,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
-  "caixa_apos_buffet": 21653.0,
+  "caixa_apos_buffet": 7919.03,
   "devolucoes": 870,
-  "saldo_disponivel": 39159.03,
-  "saldo_conta": 38859.06,
+  "saldo_disponivel": 8559.03,
+  "saldo_conta": 8259.06,
   "saldo_especie": 300,
   "rendimentos": 105.97,
   "total_arrecadado": 44398.97,
@@ -28,7 +28,9 @@
   "brindes_adultos": 66,
   "brindes_recebidos": 16,
   "presentes_criancas": 71,
-  "criancas": 70
+  "criancas": 70,
+  "buffet_pago": 22000,
+  "buffet_a_pagar": 760
  },
  "faixas": [
   {
@@ -669,9 +671,9 @@
   {
    "posto": "Sgt",
    "nome": "Mota",
-   "pessoas": 3,
+   "pessoas": 1,
    "situacao": "PENDENTE",
-   "parcelas": 2
+   "parcelas": 0
   },
   {
    "posto": "Sgt",
@@ -865,7 +867,7 @@
   {
    "posto": "Sd",
    "nome": "Matheus Henrique Motta Ribeiro",
-   "pessoas": 4,
+   "pessoas": 6,
    "situacao": "QUITADO",
    "parcelas": 3
   },
@@ -1293,13 +1295,34 @@
    "forma": "Pix",
    "valor": 120,
    "doc": "Extrato Itaú (notas a anexar)"
+  },
+  {
+   "data": "18/12",
+   "desc": "Buffet (pagamento parcial; restam R$ 760 do fechamento de 14/12)",
+   "forma": "Pix",
+   "valor": 22000,
+   "doc": "Extrato Itaú (a anexar)"
+  },
+  {
+   "data": "18/12",
+   "desc": "Equipe de drinks (bartenders)",
+   "forma": "Pix",
+   "valor": 6000,
+   "doc": "Extrato Itaú (a anexar)"
+  },
+  {
+   "data": "18/12",
+   "desc": "Estação de sorvete e açaí",
+   "forma": "Pix",
+   "valor": 2600,
+   "doc": "Extrato Itaú (a anexar)"
   }
  ],
  "a_pagar": [
   {
    "item": "Buffet (Victor Festas e Eventos)",
-   "ref": "custo_buffet",
-   "situacao": "Estimado, acerto final após a confirmação de presenças"
+   "situacao": "Já pago R$ 22.000 (contagem de 14/12: 380 pessoas + 14 vagas de margem). Resta R$ 760; adesões após 14/12 serão acrescidas",
+   "valor": 760
   },
   {
    "item": "Chopp",
@@ -1307,7 +1330,7 @@
    "situacao": "Adiantamento de R$ 200 já pago (24/11). 4 barris de chopp claro de bonificação; barris consignados (R$ 420) pagos só se forem usados"
   }
  ],
- "extrato_data": "14/12/2026, às 11h03, mais o Pix de R$ 240 recebido às 12h57 (comprovante)",
+ "extrato_data": "14/12/2026, às 11h03",
  "cerveja": {
   "preco_latao": 4.5,
   "preco_litrao": 5.4,
