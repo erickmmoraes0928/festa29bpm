@@ -1429,6 +1429,36 @@
    "qtd": 71,
    "un": "garrafas",
    "obs": "142 litros (12 fardos)"
+  },
+  {
+   "item": "Refrigerante 2 L (consignado)",
+   "qtd": 168,
+   "un": "garrafas",
+   "obs": "336 litros (14 fardos); paga só o consumido"
+  },
+  {
+   "item": "Carne (doação Frinense)",
+   "qtd": 20,
+   "un": "kg",
+   "obs": "Contra-filé"
+  },
+  {
+   "item": "Nugget",
+   "qtd": 12,
+   "un": "kg",
+   "obs": ""
+  },
+  {
+   "item": "Batata frita",
+   "qtd": 20,
+   "un": "kg",
+   "obs": ""
+  },
+  {
+   "item": "Linguiça",
+   "qtd": 20,
+   "un": "kg",
+   "obs": ""
   }
  ]
 }
