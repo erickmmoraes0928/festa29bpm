@@ -460,6 +460,13 @@
   },
   {
    "posto": "Sgt",
+   "nome": "Angelo Márcio Oliveira Souza",
+   "pessoas": 1,
+   "situacao": "QUITADO",
+   "parcelas": 1
+  },
+  {
+   "posto": "Sgt",
    "nome": "Anselmo Arcendino Pereira",
    "pessoas": 3,
    "situacao": "QUITADO",
@@ -933,13 +940,6 @@
    "pessoas": 3,
    "situacao": "QUITADO",
    "parcelas": 3
-  },
-  {
-   "posto": "",
-   "nome": "Angelo Márcio Oliveira Souza",
-   "pessoas": 1,
-   "situacao": "QUITADO",
-   "parcelas": 1
   }
  ],
  "doacoes": [
