@@ -1358,9 +1358,15 @@
  "estoque": [
   {
    "item": "Água mineral 500 ml",
-   "qtd": 335,
+   "qtd": 561,
    "un": "garrafas",
-   "obs": "167,5 litros"
+   "obs": "280,5 litros"
+  },
+  {
+   "item": "Refrigerante 2 L",
+   "qtd": 75,
+   "un": "garrafas",
+   "obs": "150 litros (12 fardos)"
   }
  ]
 }
