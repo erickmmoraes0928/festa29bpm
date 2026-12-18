@@ -177,9 +177,9 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);padding-left:max(
       <div class="s">Todas as adesões quitadas. Somando as doações: <b data-draw="ind" data-fmt="brl" data-source="indicadores" data-field="valor" data-where="indicador=total_integral">—</b></div>
     </div>
     <div class="fx-tile">
-      <div class="k">Buffet estimado</div>
+      <div class="k">Buffet – custo final</div>
       <div class="v" data-draw="ind" data-fmt="brl" data-source="indicadores" data-field="valor" data-where="indicador=custo_buffet">—</div>
-      <div class="s">R$ 75 adulto, R$ 40 adolescente de 12 a 17 anos, grátis até 11 anos. Inclui 15 vagas de adulto de margem para convidados.</div>
+      <div class="s">295 adultos × R$ 75 (280 confirmados + 15 de margem) e 46 adolescentes × R$ 40; 74 crianças grátis. Pago: <b data-draw="ind" data-fmt="brl" data-source="indicadores" data-field="valor" data-where="indicador=buffet_pago">—</b>. Falta pagar: <b data-draw="ind" data-fmt="brl" data-source="indicadores" data-field="valor" data-where="indicador=buffet_a_pagar">—</b>. Convidados externos cobertos por 20 cortesias do buffet + as 15 vagas de margem.</div>
     </div>
     <div class="fx-tile">
       <div class="k">Caixa previsto após o buffet</div>
@@ -381,7 +381,7 @@ fetch('dados.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(D=>{
  document.querySelectorAll('[data-draw="ind"]').forEach(el=>{const k=new URLSearchParams(el.dataset.where).get('indicador');el.textContent=(k in I)?fmt(Number(I[k]),el.dataset.fmt):'—';});
  document.querySelectorAll('[data-draw="fin"]').forEach(el=>bars(el,[
   ['receita_prevista','Adesões com pagamento integral',C[4]],['arrecadado_adesoes_liq','Arrecadado com adesões',C[0]],
-  ['doacoes','Doações recebidas',C[1]],['a_receber','Parcelas a receber',C[2]],['custo_buffet','Buffet estimado',C[3]]
+  ['doacoes','Doações recebidas',C[1]],['a_receber','Parcelas a receber',C[2]],['custo_buffet','Buffet (custo final)',C[3]]
  ].map(([k,lab,color])=>({lab,color,v:Number(I[k]||0),txt:brl.format(Number(I[k]||0))}))));
  document.querySelectorAll('[data-draw="faixas-bar"]').forEach(el=>bars(el,D.faixas.map((r,i)=>({lab:r.faixa,color:C[i],v:Number(r.pessoas),txt:int.format(r.pessoas)+' pessoas'}))));
  const totS=(D.saidas||[]).reduce((a,r)=>a+Number(r.valor||0),0);
