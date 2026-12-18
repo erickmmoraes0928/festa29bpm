@@ -1,43 +1,43 @@
 {
  "atualizado_em": "18/12/2026",
  "indicadores": {
-  "adesoes": 125,
-  "pessoas": 398,
-  "arrecadado_adesoes": 35900,
+  "adesoes": 126,
+  "pessoas": 400,
+  "arrecadado_adesoes": 36200,
   "doacoes": 11453.0,
-  "total_entradas": 47478.67,
+  "total_entradas": 47778.67,
   "a_receber": 0,
-  "receita_prevista": 34820,
-  "total_integral": 46273.0,
-  "custo_buffet": 23815,
+  "receita_prevista": 35120,
+  "total_integral": 46573.0,
+  "custo_buffet": 23965,
   "despesas": 35841.66,
-  "quitados": 125,
+  "quitados": 126,
   "em_dia": 0,
   "atrasados": 0,
   "brindes": 50,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
-  "caixa_apos_buffet": 9043.73,
+  "caixa_apos_buffet": 8893.73,
   "devolucoes": 1080,
   "saldo_disponivel": 10858.73,
   "saldo_conta": 10558.76,
   "saldo_especie": 300,
   "rendimentos": 125.67,
-  "total_arrecadado": 46398.67,
-  "arrecadado_adesoes_liq": 34820,
+  "total_arrecadado": 46698.67,
+  "arrecadado_adesoes_liq": 35120,
   "brindes_adultos": 66,
   "brindes_recebidos": 16,
   "presentes_criancas": 71,
   "criancas": 74,
   "buffet_pago": 22000,
-  "buffet_a_pagar": 1815
+  "buffet_a_pagar": 1965
  },
  "faixas": [
   {
    "faixa": "Adultos (18+)",
-   "pessoas": 278,
+   "pessoas": 280,
    "valor_unitario": 75,
-   "total": 20850
+   "total": 21000
   },
   {
    "faixa": "Margem para convidados (adultos)",
@@ -357,6 +357,13 @@
    "posto": "ST",
    "nome": "Manoel Vertente da Silveira Junior",
    "pessoas": 4,
+   "situacao": "QUITADO",
+   "parcelas": 3
+  },
+  {
+   "posto": "ST",
+   "nome": "Marco Antonio de Souza",
+   "pessoas": 2,
    "situacao": "QUITADO",
    "parcelas": 3
   },
@@ -1382,8 +1389,8 @@
  "a_pagar": [
   {
    "item": "Buffet (Victor Festas e Eventos)",
-   "situacao": "Já pago R$ 22.000. Contagem de 18/12: 398 pessoas + 15 vagas de margem (R$ 23.815). Resta R$ 1.815",
-   "valor": 1815
+   "situacao": "Já pago R$ 22.000. Contagem de 18/12: 400 pessoas + 15 vagas de margem (R$ 23.965). Resta R$ 1.965",
+   "valor": 1965
   },
   {
    "item": "Chopp",
