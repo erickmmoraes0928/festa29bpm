@@ -1,43 +1,43 @@
 {
  "atualizado_em": "18/12/2026",
  "indicadores": {
-  "adesoes": 119,
-  "pessoas": 380,
-  "arrecadado_adesoes": 34070,
-  "doacoes": 11093.0,
+  "adesoes": 118,
+  "pessoas": 376,
+  "arrecadado_adesoes": 33860,
+  "doacoes": 11303.0,
   "total_entradas": 45268.97,
   "a_receber": 120,
-  "receita_prevista": 33320,
-  "total_integral": 44413.0,
-  "custo_buffet": 22760,
+  "receita_prevista": 32900,
+  "total_integral": 44203.0,
+  "custo_buffet": 22530,
   "despesas": 35841.66,
-  "quitados": 118,
+  "quitados": 117,
   "em_dia": 0,
   "atrasados": 1,
   "brindes": 50,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
-  "caixa_apos_buffet": 7919.03,
-  "devolucoes": 870,
-  "saldo_disponivel": 8559.03,
-  "saldo_conta": 8259.06,
+  "caixa_apos_buffet": 7939.03,
+  "devolucoes": 1080,
+  "saldo_disponivel": 8349.03,
+  "saldo_conta": 8049.06,
   "saldo_especie": 300,
   "rendimentos": 105.97,
-  "total_arrecadado": 44398.97,
-  "arrecadado_adesoes_liq": 33200,
+  "total_arrecadado": 44188.97,
+  "arrecadado_adesoes_liq": 32780,
   "brindes_adultos": 66,
   "brindes_recebidos": 16,
   "presentes_criancas": 71,
   "criancas": 70,
   "buffet_pago": 22000,
-  "buffet_a_pagar": 760
+  "buffet_a_pagar": 530
  },
  "faixas": [
   {
    "faixa": "Adultos (18+)",
-   "pessoas": 266,
+   "pessoas": 264,
    "valor_unitario": 75,
-   "total": 19950
+   "total": 19800
   },
   {
    "faixa": "Margem para convidados (adultos)",
@@ -47,9 +47,9 @@
   },
   {
    "faixa": "Adolescentes (12 a 17)",
-   "pessoas": 44,
+   "pessoas": 42,
    "valor_unitario": 40,
-   "total": 1760
+   "total": 1680
   },
   {
    "faixa": "Crianças (até 11)",
@@ -357,13 +357,6 @@
    "posto": "ST",
    "nome": "Max José Souza Miranda",
    "pessoas": 3,
-   "situacao": "QUITADO",
-   "parcelas": 3
-  },
-  {
-   "posto": "ST",
-   "nome": "Pedro Alex da Silva",
-   "pessoas": 4,
    "situacao": "QUITADO",
    "parcelas": 3
   },
@@ -1025,6 +1018,12 @@
    "valor": 605,
    "forma": "Pix",
    "situacao": "Recebida"
+  },
+  {
+   "doador": "ST Pedro Alex da Silva",
+   "valor": 210,
+   "forma": "Reclassificação",
+   "situacao": "Recebida"
   }
  ],
  "brindes": [
@@ -1316,13 +1315,20 @@
    "forma": "Pix",
    "valor": 2600,
    "doc": "Extrato Itaú (a anexar)"
+  },
+  {
+   "data": "18/12",
+   "desc": "Devolução parcial por desistência de adesão (metade mantida como doação por vontade do militar)",
+   "forma": "Pix",
+   "valor": 210,
+   "doc": "Extrato Itaú (a anexar)"
   }
  ],
  "a_pagar": [
   {
    "item": "Buffet (Victor Festas e Eventos)",
-   "situacao": "Já pago R$ 22.000 (contagem de 14/12: 380 pessoas + 14 vagas de margem). Resta R$ 760; adesões após 14/12 serão acrescidas",
-   "valor": 760
+   "situacao": "Já pago R$ 22.000 (contagem de 18/12: 376 pessoas + 14 vagas de margem). Resta R$ 530; adesões novas serão acrescidas",
+   "valor": 530
   },
   {
    "item": "Chopp",
