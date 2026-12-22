@@ -1,23 +1,23 @@
 {
- "atualizado_em": "21/12/2026",
+ "atualizado_em": "22/12/2026",
  "indicadores": {
-  "adesoes": 129,
-  "pessoas": 405,
+  "adesoes": 130,
+  "pessoas": 406,
   "arrecadado_adesoes": 36800,
   "doacoes": 11453.0,
   "total_entradas": 48378.67,
-  "a_receber": 0,
-  "receita_prevista": 35720,
-  "total_integral": 47173.0,
-  "custo_buffet": 23890,
+  "a_receber": 150,
+  "receita_prevista": 35870,
+  "total_integral": 47323.0,
+  "custo_buffet": 23965,
   "despesas": 35841.66,
   "quitados": 129,
   "em_dia": 0,
-  "atrasados": 0,
+  "atrasados": 1,
   "brindes": 50,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
-  "caixa_apos_buffet": 9568.73,
+  "caixa_apos_buffet": 9643.73,
   "devolucoes": 1080,
   "saldo_disponivel": 11458.73,
   "saldo_conta": 11158.76,
@@ -30,14 +30,14 @@
   "presentes_criancas": 71,
   "criancas": 75,
   "buffet_pago": 22000,
-  "buffet_a_pagar": 1890
+  "buffet_a_pagar": 1965
  },
  "faixas": [
   {
    "faixa": "Adultos (18+)",
-   "pessoas": 284,
+   "pessoas": 285,
    "valor_unitario": 75,
-   "total": 21300
+   "total": 21375
   },
   {
    "faixa": "Margem para convidados (adultos)",
@@ -520,6 +520,13 @@
    "pessoas": 1,
    "situacao": "QUITADO",
    "parcelas": 1
+  },
+  {
+   "posto": "Sgt",
+   "nome": "Darko da Costa Loureiro",
+   "pessoas": 1,
+   "situacao": "PENDENTE",
+   "parcelas": 0
   },
   {
    "posto": "Sgt",
@@ -1410,8 +1417,8 @@
  "a_pagar": [
   {
    "item": "Buffet (Victor Festas e Eventos)",
-   "situacao": "Custo final R$ 23.890 (405 pessoas + 10 vagas de margem). Pago R$ 22.000 em 14/12. Resta R$ 1.890",
-   "valor": 1890
+   "situacao": "Custo final R$ 23.965 (406 pessoas + 10 vagas de margem). Pago R$ 22.000 em 14/12. Resta R$ 1.965",
+   "valor": 1965
   },
   {
    "item": "Chopp",
