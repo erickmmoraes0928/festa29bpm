@@ -3,34 +3,34 @@
  "indicadores": {
   "adesoes": 130,
   "pessoas": 406,
-  "arrecadado_adesoes": 36800,
+  "arrecadado_adesoes": 36950,
   "doacoes": 11453.0,
-  "total_entradas": 48378.67,
-  "a_receber": 150,
+  "total_entradas": 48564.56,
+  "a_receber": 0,
   "receita_prevista": 35870,
   "total_integral": 47323.0,
   "custo_buffet": 23965,
-  "despesas": 35841.66,
-  "quitados": 129,
+  "despesas": 38805.26,
+  "quitados": 130,
   "em_dia": 0,
-  "atrasados": 1,
+  "atrasados": 0,
   "brindes": 50,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
-  "caixa_apos_buffet": 9643.73,
+  "caixa_apos_buffet": 8606.02,
   "devolucoes": 1080,
-  "saldo_disponivel": 11458.73,
-  "saldo_conta": 11458.76,
+  "saldo_disponivel": 8681.02,
+  "saldo_conta": 8681.05,
   "saldo_especie": 0,
-  "rendimentos": 125.67,
-  "total_arrecadado": 47298.67,
-  "arrecadado_adesoes_liq": 35720,
+  "rendimentos": 161.56,
+  "total_arrecadado": 47484.56,
+  "arrecadado_adesoes_liq": 35870,
   "brindes_adultos": 66,
   "brindes_recebidos": 16,
   "presentes_criancas": 71,
   "criancas": 75,
-  "buffet_pago": 22000,
-  "buffet_a_pagar": 1965
+  "buffet_pago": 23890,
+  "buffet_a_pagar": 75
  },
  "faixas": [
   {
@@ -525,8 +525,8 @@
    "posto": "Sgt",
    "nome": "Darko da Costa Loureiro",
    "pessoas": 1,
-   "situacao": "PENDENTE",
-   "parcelas": 0
+   "situacao": "QUITADO",
+   "parcelas": 1
   },
   {
    "posto": "Sgt",
@@ -1412,13 +1412,34 @@
    "forma": "Pix",
    "valor": 210,
    "doc": "Extrato Itaú"
+  },
+  {
+   "data": "21/12",
+   "desc": "Buffet (2ª parcela)",
+   "forma": "Pix",
+   "valor": 1890,
+   "doc": "Extrato Itaú"
+  },
+  {
+   "data": "21/12",
+   "desc": "Brindes para as crianças e material de uso na festa (líquido do troco)",
+   "forma": "Pix",
+   "valor": 797.5,
+   "doc": "Extrato Itaú (notas a anexar)"
+  },
+  {
+   "data": "22/12",
+   "desc": "Mantimentos para a festa",
+   "forma": "Pix",
+   "valor": 276.1,
+   "doc": "Extrato Itaú (notas a anexar)"
   }
  ],
  "a_pagar": [
   {
    "item": "Buffet (Victor Festas e Eventos)",
-   "situacao": "Custo final R$ 23.965 (406 pessoas + 10 vagas de margem). Pago R$ 22.000 em 14/12. Resta R$ 1.965",
-   "valor": 1965
+   "situacao": "Custo final R$ 23.965 (406 pessoas + 10 vagas de margem). Pago R$ 23.890 (14/12 e 21/12). Resta R$ 75",
+   "valor": 75
   },
   {
    "item": "Chopp",
@@ -1426,7 +1447,7 @@
    "situacao": "Adiantamento de R$ 200 já pago (24/11). 4 barris de chopp claro de bonificação; barris consignados (R$ 420) pagos só se forem usados"
   }
  ],
- "extrato_data": "18/12/2026, às 15h14 (Pix de 20, 21 e 22/12 conferidos por comprovante)",
+ "extrato_data": "22/12/2026, às 14h24",
  "cerveja": {
   "preco_latao": 4.5,
   "preco_litrao": 5.4,
