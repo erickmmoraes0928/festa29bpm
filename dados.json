@@ -20,8 +20,8 @@
   "caixa_apos_buffet": 9643.73,
   "devolucoes": 1080,
   "saldo_disponivel": 11458.73,
-  "saldo_conta": 11158.76,
-  "saldo_especie": 300,
+  "saldo_conta": 11458.76,
+  "saldo_especie": 0,
   "rendimentos": 125.67,
   "total_arrecadado": 47298.67,
   "arrecadado_adesoes_liq": 35720,
@@ -1426,7 +1426,7 @@
    "situacao": "Adiantamento de R$ 200 já pago (24/11). 4 barris de chopp claro de bonificação; barris consignados (R$ 420) pagos só se forem usados"
   }
  ],
- "extrato_data": "18/12/2026, às 15h14 (Pix de 20 e 21/12 conferidos por comprovante)",
+ "extrato_data": "18/12/2026, às 15h14 (Pix de 20, 21 e 22/12 conferidos por comprovante)",
  "cerveja": {
   "preco_latao": 4.5,
   "preco_litrao": 5.4,
