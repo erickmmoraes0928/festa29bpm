@@ -1,23 +1,23 @@
 {
- "atualizado_em": "22/12/2026",
+ "atualizado_em": "23/12/2026",
  "indicadores": {
-  "adesoes": 130,
-  "pessoas": 406,
+  "adesoes": 132,
+  "pessoas": 419,
   "arrecadado_adesoes": 36950,
   "doacoes": 11453.0,
   "total_entradas": 48564.56,
-  "a_receber": 0,
-  "receita_prevista": 35870,
-  "total_integral": 47323.0,
-  "custo_buffet": 23965,
+  "a_receber": 720,
+  "receita_prevista": 36590,
+  "total_integral": 48043.0,
+  "custo_buffet": 24720,
   "despesas": 38805.26,
-  "quitados": 130,
+  "quitados": 129,
   "em_dia": 0,
-  "atrasados": 0,
+  "atrasados": 3,
   "brindes": 50,
   "credito_salgados": 1400,
   "custos_a_pagar": 0,
-  "caixa_apos_buffet": 8606.02,
+  "caixa_apos_buffet": 8571.02,
   "devolucoes": 1080,
   "saldo_disponivel": 8681.02,
   "saldo_conta": 8681.05,
@@ -28,16 +28,16 @@
   "brindes_adultos": 66,
   "brindes_recebidos": 16,
   "presentes_criancas": 71,
-  "criancas": 75,
+  "criancas": 77,
   "buffet_pago": 23890,
-  "buffet_a_pagar": 75
+  "buffet_a_pagar": 830
  },
  "faixas": [
   {
    "faixa": "Adultos (18+)",
-   "pessoas": 285,
+   "pessoas": 294,
    "valor_unitario": 75,
-   "total": 21375
+   "total": 22050
   },
   {
    "faixa": "Margem para convidados (adultos)",
@@ -47,13 +47,13 @@
   },
   {
    "faixa": "Adolescentes (12 a 17)",
-   "pessoas": 46,
+   "pessoas": 48,
    "valor_unitario": 40,
-   "total": 1840
+   "total": 1920
   },
   {
    "faixa": "Crianças (até 11)",
-   "pessoas": 75,
+   "pessoas": 77,
    "valor_unitario": 0,
    "total": 0
   }
@@ -83,7 +83,7 @@
   {
    "posto": "Maj",
    "nome": "Erick Martins de Moraes",
-   "pessoas": 4,
+   "pessoas": 6,
    "situacao": "QUITADO",
    "parcelas": 3
   },
@@ -530,6 +530,13 @@
   },
   {
    "posto": "Sgt",
+   "nome": "De Miranda",
+   "pessoas": 6,
+   "situacao": "A CONFERIR",
+   "parcelas": 0
+  },
+  {
+   "posto": "Sgt",
    "nome": "Deiveson de Araujo Ribeiro",
    "pessoas": 4,
    "situacao": "QUITADO",
@@ -853,8 +860,8 @@
   {
    "posto": "Sgt",
    "nome": "Silvana Rodrigues Campos",
-   "pessoas": 3,
-   "situacao": "QUITADO",
+   "pessoas": 4,
+   "situacao": "A CONFERIR",
    "parcelas": 3
   },
   {
@@ -877,6 +884,13 @@
    "pessoas": 4,
    "situacao": "QUITADO",
    "parcelas": 3
+  },
+  {
+   "posto": "Sgt",
+   "nome": "Vieira",
+   "pessoas": 4,
+   "situacao": "A CONFERIR",
+   "parcelas": 0
   },
   {
    "posto": "Sgt",
@@ -1438,8 +1452,8 @@
  "a_pagar": [
   {
    "item": "Buffet (Victor Festas e Eventos)",
-   "situacao": "Custo final R$ 23.965 (406 pessoas + 10 vagas de margem). Pago R$ 23.890 (14/12 e 21/12). Resta R$ 75",
-   "valor": 75
+   "situacao": "Custo R$ 24.720 (419 pessoas + 10 vagas de margem). Pago R$ 23.890. Resta R$ 830",
+   "valor": 830
   },
   {
    "item": "Chopp",
